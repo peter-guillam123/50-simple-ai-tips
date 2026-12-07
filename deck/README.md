@@ -20,9 +20,16 @@ card copies on click.
 | --- | --- | --- |
 | Cover and running order | 1 minute | 1–2 |
 | Part one: the tools you can use | 5 minutes | 3–6 |
-| Part two: searching with AI | 15 minutes | 7–14 |
-| Part three: Gemini Notebook | 25 minutes | 15, more to come |
-| Questions | 15 minutes | 16 |
+| Part two: where we are now | 10 minutes | 7–14 |
+| Part three: searching with AI | 10 minutes | 15–21 |
+| Part four: Gemini Notebook | 20 minutes | 22, more to come |
+| Questions | 15 minutes | 23 |
+
+Part two comes from the [AI working group deck](https://peter-guillam123.github.io/ai-working-group/),
+slides 3, 5, 6, 7, 9, 10 and 8 in that order. The words are unchanged; the
+sources for its figures are in that repo's `SOURCES.md`. Its two
+interactive pieces come with it: `predictor.js` (the next-word slide) and
+`stream.js` (the reasoning slide).
 
 ## Still to do
 
@@ -59,6 +66,13 @@ starts a video from the top when its slide comes up and stops it when you
 move on. The repo is public, so recordings show public material only.
 
 ## Changelog
+
+**7 December 2026.** A new part two, Where we are now, before searching:
+seven slides from the AI working group deck on how AI got from a chatbot
+to an agent, in four layers, ending on the hard tests falling. Searching
+is now part three and Gemini Notebook part four. To keep the hour, the
+running order now gives part two 10 minutes, searching 10 and Notebook
+20.
 
 **23 November 2026, late.** The first recording is in: the Ask panel on
 a UK Parliament video of PMQs, asked whether Brexit came up. It replaces

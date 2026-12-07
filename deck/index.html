@@ -66,15 +66,20 @@
         </li>
         <li data-fx="rise" style="--d:370ms">
           <span class="rs-part">Part two</span>
-          <span class="rs-time">15 minutes</span>
-          <span class="rs-what">Searching with AI: four ways to ask a question</span>
+          <span class="rs-time">10 minutes</span>
+          <span class="rs-what">Where we are now: how AI got from chatbot to agent</span>
         </li>
         <li data-fx="rise" style="--d:440ms">
           <span class="rs-part">Part three</span>
-          <span class="rs-time"><mark>25 minutes</mark></span>
-          <span class="rs-what">Gemini Notebook: answers from your own documents</span>
+          <span class="rs-time">10 minutes</span>
+          <span class="rs-what">Searching with AI: four ways to ask a question</span>
         </li>
         <li data-fx="rise" style="--d:510ms">
+          <span class="rs-part">Part four</span>
+          <span class="rs-time"><mark>20 minutes</mark></span>
+          <span class="rs-what">Gemini Notebook: answers from your own documents</span>
+        </li>
+        <li data-fx="rise" style="--d:580ms">
           <span class="rs-part">Questions</span>
           <span class="rs-time">15 minutes</span>
           <span class="rs-what">Anything you like</span>
@@ -246,13 +251,352 @@
   </section>
 
   <!-- ============================================================
-       07 — Part two opener
+       PART TWO — Where we are now. Imported from the AI working group
+       deck (peter-guillam123/ai-working-group, slides 3, 5, 6, 7, 9, 10
+       and 8, in that order). Words unchanged; only the part label,
+       ghost numeral and footer changed. Sources for every figure are in
+       that repo's SOURCES.md. Interactive pieces: predictor.js (layer
+       1) and stream.js (layer 2).
        ============================================================ -->
+
   <section class="slide ink section-opener" data-label="Part two">
     <div class="rule-band"></div>
     <span class="chapter-ghost" aria-hidden="true" data-fx="ghost" style="--d:150ms">02</span>
 
     <div class="chapter-num" data-fx="rise" style="--d:100ms">Part two</div>
+    <h1 data-split data-split-base="260" data-split-step="50">Where we are <em>now.</em></h1>
+    <p class="section-dek" data-fx="rise" style="--d:780ms">Three years ago it was a chatbot. Now it plans, uses tools and acts for you. How it got here, in four layers, and what comes with it.</p>
+
+    <div class="slide-foot">
+      <span class="wm">The beginner's guide to AI in the newsroom</span>
+      <span class="num">03 / NN</span>
+    </div>
+  </section>
+
+  <section class="slide slide--map" data-label="Four layers">
+    <div class="rule-band"></div>
+
+    <p class="kicker" data-fx="rise" style="--d:60ms">How it got here</p>
+    <h2 class="slide-title" data-split>Four layers, one <em>agent</em>.</h2>
+
+    <div class="slide-body">
+      <div data-fx="fade" style="--d:200ms">
+        <svg class="rings" viewBox="0 0 760 760" role="img" aria-label="Four concentric rings: the LLM at the centre, then reasoning, then the loop, then the harness on the outside">
+          <defs>
+            <path id="arc4" d="M 63 380 A 317 317 0 0 1 697 380"/><path id="arc3" d="M 153 380 A 227 227 0 0 1 607 380"/><path id="arc2" d="M 241 380 A 139 139 0 0 1 519 380"/>
+          </defs>
+          <circle class="disc d4" cx="380" cy="380" r="370" data-fx="pop" style="--d:900ms"/>
+          <circle class="disc d3" cx="380" cy="380" r="280" data-fx="pop" style="--d:700ms"/>
+          <circle class="disc d2" cx="380" cy="380" r="190" data-fx="pop" style="--d:500ms"/>
+          <circle class="disc d1" cx="380" cy="380" r="105" data-fx="pop" style="--d:300ms"/>
+          <g data-fx="fade" style="--d:1250ms">
+            <text class="ring-label d4-label"><textPath href="#arc4" startOffset="50%" text-anchor="middle">4 · The harness</textPath></text>
+            <text class="ring-label"><textPath href="#arc3" startOffset="50%" text-anchor="middle">3 · The loop</textPath></text>
+            <text class="ring-label"><textPath href="#arc2" startOffset="50%" text-anchor="middle">2 · Reasoning</textPath></text>
+            <text class="core-label" x="380" y="386" text-anchor="middle">The LLM</text>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <ol class="layer-list">
+          <li data-fx="rise" style="--d:360ms"><span class="ln">1</span><div><h3>The LLM <small>2022</small></h3><p>A large language model: it predicts the next word, having read a vast share of the internet.</p></div></li>
+          <li data-fx="rise" style="--d:560ms"><span class="ln">2</span><div><h3>Reasoning <small>2024</small></h3><p>The LLM writes out a plan and its working before it answers.</p></div></li>
+          <li data-fx="rise" style="--d:760ms"><span class="ln">3</span><div><h3>The loop <small>2025</small></h3><p>Plans, acts, checks, and goes again until the job is done.</p></div></li>
+          <li data-fx="rise" style="--d:960ms"><span class="ln">4</span><div><h3>The harness <small>2025</small></h3><p>The tools and access around it: browser, files, email, apps.</p></div></li>
+        </ol>
+        <p class="layer-sum" data-fx="rise" style="--d:1300ms">Together, an <b>agent</b>: not a better chatbot, but something that does the work.</p>
+      </div>
+    </div>
+
+    <div class="slide-foot">
+      <span class="wm">The beginner's guide to AI in the newsroom</span>
+      <span class="num">01 / NN</span>
+    </div>
+  </section>
+
+  <section class="slide slide--layer" data-layer="1" data-label="Layer 1: the LLM">
+    <div class="rule-band"></div>
+    <div class="rings-badge" data-on="1" data-fx="fade" style="--d:200ms"><span class="badge-text">Layer 1<b>The LLM</b></span><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><circle class="disc d4" cx="380" cy="380" r="370"/><circle class="disc d3" cx="380" cy="380" r="280"/><circle class="disc d2" cx="380" cy="380" r="190"/><circle class="disc d1" cx="380" cy="380" r="105"/></svg></div>
+
+    <p class="kicker" data-fx="rise" style="--d:60ms">Layer 1 · The LLM</p>
+    <h2 class="slide-title" data-split>It guesses the next <em>word</em>.</h2>
+
+    <div class="slide-body">
+      <div class="pred" id="pred" data-fx="rise" style="--d:300ms">
+        <div class="pred-left">
+          <p class="pred-sentence">The cat sat on the <span class="pred-caret" aria-hidden="true"></span></p>
+          <div class="pred-controls">
+            <button class="pred-pick" type="button">Let the model choose</button>
+            <button class="pred-reset" type="button">Start again</button>
+          </div>
+          <div class="pred-temp" role="group" aria-label="How much risk it takes">
+            <span class="pred-temp-label">How much risk it takes</span>
+            <button type="button" data-t="cautious" aria-pressed="false">Cautious</button>
+            <button type="button" data-t="normal" aria-pressed="true">Normal</button>
+            <button type="button" data-t="wild" aria-pressed="false">Wild</button>
+          </div>
+          <p class="pred-live vh" aria-live="polite"></p>
+        </div>
+        <div class="pred-right">
+          <p class="pred-q">What comes next? Its odds:</p>
+          <div class="pred-bars">
+            <p class="pred-static">mat 52% · sofa 21% · windowsill 13% · keyboard 9% · everything else 5%</p>
+          </div>
+          <p class="wg-source pred-note">The odds are made up, to show the idea. A real model picks from tens of thousands of word-pieces, every time.</p>
+        </div>
+      </div>
+
+      <div class="grown">
+        <p class="wg-label" data-fx="rise" style="--d:1100ms">Grown, not built: nobody wrote its rules. Three stages of training</p>
+        <ol class="grown-steps">
+          <li data-fx="rise" style="--d:1200ms"><h4>Read everything</h4><p>Predicting the next word across much of the internet. Knowledge, but no manners.</p></li>
+          <li data-fx="rise" style="--d:1320ms"><h4>Learn what people like</h4><p>People rate its answers, and it is nudged towards the ones they prefer.</p></li>
+          <li class="hot" data-fx="rise" style="--d:1440ms"><h4>Practise on tasks</h4><p>Rewarded for getting checkable tasks right. This is where reasoning came from.</p></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="slide-foot">
+      <span class="wm">The beginner's guide to AI in the newsroom</span>
+      <span class="num">01 / NN</span>
+    </div>
+  </section>
+
+  <section class="slide slide--layer" data-layer="2" data-label="Layer 2: reasoning">
+    <div class="rule-band"></div>
+    <div class="rings-badge" data-on="2" data-fx="fade" style="--d:200ms"><span class="badge-text">Layer 2<b>Reasoning</b></span><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><circle class="disc d4" cx="380" cy="380" r="370"/><circle class="disc d3" cx="380" cy="380" r="280"/><circle class="disc d2" cx="380" cy="380" r="190"/><circle class="disc d1" cx="380" cy="380" r="105"/></svg></div>
+
+    <p class="kicker" data-fx="rise" style="--d:60ms">Layer 2 · Reasoning</p>
+    <h2 class="slide-title" data-split>It thinks before it <em>answers</em>.</h2>
+
+    <div class="slide-body">
+      <div class="l2-grid">
+        <div>
+          <p class="same-q" data-fx="rise" style="--d:260ms"><b>The same question, two ways</b>A council says its budget went up 4%, but spending per resident fell. Can both be true?</p>
+          <div class="ways">
+            <div class="way fast" data-fx="rise" style="--d:500ms" data-stream-seq data-start="900">
+              <p class="way-head">Answers straight away</p>
+              <p class="way-a" data-stream data-rate="55">No. If the budget went up, the money spent on each resident went up too.</p>
+              <p class="verdict" data-stream="show" data-pause="350">Wrong</p>
+            </div>
+            <div class="way slow" data-fx="rise" style="--d:700ms" data-stream-seq data-start="1000">
+              <p class="way-head"><span data-think-timer>Thinks first</span></p>
+              <ol class="way-steps">
+                <li data-stream data-rate="130" data-pause="300">Per resident means dividing by the population.</li>
+                <li data-stream data-rate="130" data-pause="450">What if the population grew faster than 4%?</li>
+                <li data-stream data-rate="130" data-pause="450">4% more money, 6% more people: 1.04 ÷ 1.06 = 0.98.</li>
+              </ol>
+              <p class="way-a" data-stream data-rate="60" data-pause="400" data-stop-timer>Yes, if the population grew faster. With 6% more residents, each gets about 2% less.</p>
+              <p class="verdict" data-stream="show" data-pause="350">Right</p>
+            </div>
+          </div>
+          <p class="l2-how" data-fx="rise" style="--d:2000ms" data-after-stream>It is <strong>the same LLM</strong>, still guessing the next word. It has just been trained to write out a plan and its working first, check itself, and only then answer.</p>
+          <p class="wg-source" data-fx="rise" style="--d:2100ms" data-after-stream>The two answers are an illustration.</p>
+        </div>
+        <div class="duel" data-fx="rise" style="--d:400ms" data-after-stream>
+          <p class="wg-label">Maths competition problems solved</p>
+          <div class="duel-bars">
+            <div class="col"><span class="v">12%</span><span class="bar" style="--h:16%;--d2:300ms"></span></div>
+            <div class="col hi"><span class="v">74%</span><span class="bar" style="--h:100%;--d2:500ms"></span></div>
+          </div>
+          <div class="duel-names"><span><b>GPT-4o</b>answers at once</span><span><b>o1</b>thinks first</span></div>
+          <p class="wg-source">Same company, same month, same test: the 2024 American Invitational Mathematics Examination. OpenAI, September 2024.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-foot">
+      <span class="wm">The beginner's guide to AI in the newsroom</span>
+      <span class="num">01 / NN</span>
+    </div>
+  </section>
+
+  <section class="slide slide--layer" data-layer="3" data-label="Layer 3: the loop">
+    <div class="rule-band"></div>
+    <div class="rings-badge" data-on="3" data-fx="fade" style="--d:200ms"><span class="badge-text">Layer 3<b>The loop</b></span><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><circle class="disc d4" cx="380" cy="380" r="370"/><circle class="disc d3" cx="380" cy="380" r="280"/><circle class="disc d2" cx="380" cy="380" r="190"/><circle class="disc d1" cx="380" cy="380" r="105"/></svg></div>
+
+    <p class="kicker" data-fx="rise" style="--d:60ms">Layer 3 · The loop</p>
+    <h2 class="slide-title" data-split>It keeps <em>going</em>.</h2>
+
+    <div class="slide-body">
+      <div class="layer-cols layer-cols--loop">
+        <div class="loop-wrap">
+          <svg class="loop-svg" viewBox="0 0 600 600" aria-hidden="true">
+            <circle class="orbit" cx="300" cy="300" r="220" data-fx="fade" style="--d:300ms"/>
+            <g data-fx="fade" style="--d:900ms">
+              <polygon class="arrow" points="-13,-11 13,0 -13,11" transform="translate(490.5 190.0) rotate(60)"/>
+              <polygon class="arrow" points="-13,-11 13,0 -13,11" transform="translate(300.0 520.0) rotate(180)"/>
+              <polygon class="arrow" points="-13,-11 13,0 -13,11" transform="translate(109.5 190.0) rotate(300)"/>
+            </g>
+          </svg>
+          <div class="loop-node" style="left:300px;top:80px;--d:400ms" data-fx="pop">Think<small>plans the next step</small></div>
+          <div class="loop-node" style="left:491px;top:410px;--d:560ms" data-fx="pop">Act<small>uses a tool</small></div>
+          <div class="loop-node" style="left:109px;top:410px;--d:720ms" data-fx="pop">Look<small>checks what happened</small></div>
+          <div class="loop-goal" data-fx="fade" style="--d:1000ms"><b>The goal</b>set by a person, then round and round until it's met</div>
+        </div>
+        <div>
+          <p class="run-goal" data-fx="rise" style="--d:300ms">Find me the cheapest train from London to Leeds on Friday morning.</p>
+          <ol class="run">
+            <li data-fx="rise" style="--d:500ms"><span class="k">Thinks</span><span>I need times and prices. I'll search a booking site.</span></li>
+            <li data-fx="rise" style="--d:640ms"><span class="k">Acts</span><span>Opens a browser. Searches London to Leeds, Friday, before noon.</span></li>
+            <li data-fx="rise" style="--d:780ms"><span class="k">Looks</span><span>14 trains, from £31 to £118.</span></li>
+            <li data-fx="rise" style="--d:920ms"><span class="k">Thinks</span><span>The 06:33 is cheapest. Check for booking fees first.</span></li>
+            <li data-fx="rise" style="--d:1060ms"><span class="k">Acts</span><span>Clicks through to the checkout for the 06:33.</span></li>
+            <li data-fx="rise" style="--d:1200ms"><span class="k">Looks</span><span>£32.50 with the fee.</span></li>
+            <li class="done" data-fx="rise" style="--d:1340ms"><span class="k">Done</span><span>Reports back, and asks before paying.</span></li>
+          </ol>
+          <div class="stamina" data-fx="rise" style="--d:1500ms">
+            <p class="wg-label">How long the best agent can work on its own</p>
+            <ol class="stamina-rows">
+              <li><span class="yr">2023</span><span class="track"><span class="fill" style="--w:0.4%"></span></span><span class="val">3½ min</span></li>
+              <li><span class="yr">Early 2025</span><span class="track"><span class="fill" style="--w:6.3%"></span></span><span class="val">1 hour</span></li>
+              <li><span class="yr">Late 2025</span><span class="track"><span class="fill" style="--w:33%"></span></span><span class="val">5 hours</span></li>
+              <li><span class="yr">2026</span><span class="track"><span class="fill" style="--w:100%"></span></span><span class="val">16+ hours</span></li>
+            </ol>
+            <p class="wg-source">Measured in how long the same task takes a skilled person; the agent succeeds half the time. METR, 2023–2026.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-foot">
+      <span class="wm">The beginner's guide to AI in the newsroom</span>
+      <span class="num">09 / NN</span>
+    </div>
+  </section>
+
+  <section class="slide slide--layer" data-layer="4" data-label="Layer 4: the harness">
+    <div class="rule-band"></div>
+    <div class="rings-badge" data-on="4" data-fx="fade" style="--d:200ms"><span class="badge-text">Layer 4<b>The harness</b></span><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><circle class="disc d4" cx="380" cy="380" r="370"/><circle class="disc d3" cx="380" cy="380" r="280"/><circle class="disc d2" cx="380" cy="380" r="190"/><circle class="disc d1" cx="380" cy="380" r="105"/></svg></div>
+
+    <p class="kicker" data-fx="rise" style="--d:60ms">Layer 4 · The harness</p>
+    <h2 class="slide-title" data-split>It gets <em>tools</em>.</h2>
+
+    <div class="slide-body">
+      <div class="layer-cols layer-cols--hub">
+        <div class="hub">
+          <svg class="hub-svg" viewBox="0 0 700 700" aria-hidden="true">
+            <circle class="rim" cx="350" cy="350" r="285" data-fx="fade" style="--d:300ms"/>
+            <g data-fx="fade" style="--d:500ms">
+              <line x1="350" y1="350" x2="350" y2="65"/><line x1="350" y1="350" x2="552" y2="148"/>
+              <line x1="350" y1="350" x2="635" y2="350"/><line x1="350" y1="350" x2="552" y2="552"/>
+              <line x1="350" y1="350" x2="350" y2="635"/><line x1="350" y1="350" x2="148" y2="552"/>
+              <line x1="350" y1="350" x2="65" y2="350"/><line x1="350" y1="350" x2="148" y2="148"/>
+            </g>
+          </svg>
+          <div class="hub-core" data-fx="fade" style="--d:200ms"><span>LLM</span></div>
+          <span class="tool" style="left:350px;top:65px;--d:600ms" data-fx="pop"><i></i>Search</span>
+          <span class="tool" style="left:552px;top:148px;--d:680ms" data-fx="pop"><i></i>Browser</span>
+          <span class="tool" style="left:635px;top:350px;--d:760ms" data-fx="pop"><i></i>Your files</span>
+          <span class="tool" style="left:552px;top:552px;--d:840ms" data-fx="pop"><i></i>Code</span>
+          <span class="tool risky" style="left:350px;top:635px;--d:920ms" data-fx="pop"><i></i>Payments</span>
+          <span class="tool risky" style="left:148px;top:552px;--d:1000ms" data-fx="pop"><i></i>Email</span>
+          <span class="tool" style="left:65px;top:350px;--d:1080ms" data-fx="pop"><i></i>Calendar</span>
+          <span class="tool" style="left:148px;top:148px;--d:1160ms" data-fx="pop"><i></i>Memory</span>
+        </div>
+        <div>
+          <p class="wg-body" data-fx="rise" style="--d:300ms">The harness is everything built around the model: <strong>which tools it can use, what it can see, what it remembers, and what it must ask you first.</strong> The same model in a different harness behaves very differently.</p>
+          <p class="wg-body" data-fx="rise" style="--d:440ms;margin-top:22px">Most now plug into apps through a shared standard, MCP, so any tool can connect to any model. The red ones are those that let it send and spend.</p>
+          <p class="wg-eyebrow" data-fx="rise" style="--d:600ms;margin-top:40px">Harnesses you'll hear about</p>
+          <ul class="harness-names" data-fx="rise" style="--d:700ms">
+            <li>Claude Code</li><li>Claude Cowork</li><li>Claude in Chrome</li><li>OpenAI Codex</li><li>ChatGPT Work</li><li>Gemini Spark</li><li>Perplexity Comet</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-foot">
+      <span class="wm">The beginner's guide to AI in the newsroom</span>
+      <span class="num">10 / NN</span>
+    </div>
+  </section>
+
+  <section class="slide slide--spread slide--better" data-label="Better models">
+    <div class="rule-band"></div>
+
+    <p class="kicker" data-fx="rise" style="--d:60ms">Meanwhile, the models themselves</p>
+    <h2 class="slide-title" data-split>The hard tests are <em>falling</em>.</h2>
+
+    <div class="slide-body">
+      <div class="db">
+          <div class="db-row" data-fx="rise" style="--d:400ms">
+            <div class="db-name"><h3>PhD-level science</h3><p>GPQA · 2023 · questions written to defeat a Google search</p></div>
+            <div class="db-track">
+              <span class="db-grid" style="left:0%"></span><span class="db-grid" style="left:50%"></span><span class="db-grid" style="left:100%"></span>
+              <span class="db-exp" style="left:65%"><i></i><b>PhD experts 65%</b></span>
+              <span class="db-span" style="left:39%;width:53%;--d:650ms" data-fx="bar"></span>
+              <span class="db-dot then" style="left:39%"></span>
+              <span class="db-lab then" style="left:39%">39%<small>GPT-4, 2023</small></span>
+              <span class="db-dot now" style="left:92%;--d:1300ms" data-fx="pop"></span>
+              <span class="db-lab now" style="left:92%">90%+ now</span>
+            </div>
+          </div>
+          <div class="db-row" data-fx="rise" style="--d:620ms">
+            <div class="db-name"><h3>Real software bugs</h3><p>SWE-bench · 2023 · fix genuine faults in real code</p></div>
+            <div class="db-track">
+              <span class="db-grid" style="left:0%"></span><span class="db-grid" style="left:50%"></span><span class="db-grid" style="left:100%"></span>
+              
+              <span class="db-span" style="left:4.4%;width:87.6%;--d:870ms" data-fx="bar"></span>
+              <span class="db-dot then" style="left:4.4%"></span>
+              <span class="db-lab then edge" style="left:4.4%">4.4%<small>2023</small></span>
+              <span class="db-dot now" style="left:92%;--d:1520ms" data-fx="pop"></span>
+              <span class="db-lab now" style="left:92%">90%+ now</span>
+            </div>
+          </div>
+          <div class="db-row" data-fx="rise" style="--d:840ms">
+            <div class="db-name"><h3>Humanity's Last Exam</h3><p>2025 · the hardest questions experts could write</p></div>
+            <div class="db-track">
+              <span class="db-grid" style="left:0%"></span><span class="db-grid" style="left:50%"></span><span class="db-grid" style="left:100%"></span>
+              
+              <span class="db-span" style="left:8%;width:53%;--d:1090ms" data-fx="bar"></span>
+              <span class="db-dot then" style="left:8%"></span>
+              <span class="db-lab then edge" style="left:8%">Under 10%<small>at launch, January 2025</small></span>
+              <span class="db-dot now" style="left:61%;--d:1740ms" data-fx="pop"></span>
+              <span class="db-lab now" style="left:61%">61% now</span>
+            </div>
+          </div>
+        <div class="db-axis"><span style="left:0%">0%</span><span style="left:50%">50%</span><span style="left:100%">100%</span></div>
+      </div>
+      <div class="finds3">
+        <p class="wg-label" data-fx="rise" style="--d:1400ms">Since October, real discoveries</p>
+        <div class="f3-row">
+          <article class="f3" data-fx="rise" style="--d:1500ms">
+            <p class="f3-when">October 2026 · Maths</p>
+            <h3>A faster way to multiply</h3>
+            <p>An OpenAI model found a much quicker way to multiply large grids of numbers, the sum at the heart of every AI system. Decades of human work had nudged the best figure in its third decimal place, to 2.371. This cut it to 2.25.</p>
+            <p class="f3-status">Still being checked by mathematicians</p>
+          </article>
+          <article class="f3" data-fx="rise" style="--d:1650ms">
+            <p class="f3-when">November 2026 · Maths</p>
+            <h3>The Riemann hypothesis</h3>
+            <p>Levent Alpöge, an Anthropic mathematician, used Claude to prove the most famous open problem in maths, posed in 1859. Computer checkers certified the 17-million-line proof the next day.</p>
+            <p class="f3-status">Machine-checked; no full human account yet</p>
+          </article>
+          <article class="f3" data-fx="rise" style="--d:1800ms">
+            <p class="f3-when">5 December 2026 · Cryptography</p>
+            <h3>The locks on the internet</h3>
+            <p>Anthropic and OpenAI said unreleased models had found weaknesses in the maths behind some of the encryption that secures the internet. They told the US government, and the NSA urged a faster move to newer standards.</p>
+            <p class="f3-status">Which algorithms, they won't say</p>
+          </article>
+        </div>
+      </div>
+      <p class="wg-source better-note" data-fx="rise" style="--d:1950ms">Stanford AI Index; Artificial Analysis; Scientific American; Lean FRO; Anthropic and OpenAI. Software scores may be flattered by leaked answers. And yes, it can count the r's in strawberry now.</p>
+    </div>
+
+    <div class="slide-foot">
+      <span class="wm">The beginner's guide to AI in the newsroom</span>
+      <span class="num">01 / NN</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       07 — Part two opener
+       ============================================================ -->
+  <section class="slide ink section-opener" data-label="Part three">
+    <div class="rule-band"></div>
+    <span class="chapter-ghost" aria-hidden="true" data-fx="ghost" style="--d:150ms">03</span>
+
+    <div class="chapter-num" data-fx="rise" style="--d:100ms">Part three</div>
     <h1 data-split data-split-base="260" data-split-step="50">Searching with <em>AI.</em></h1>
     <p class="section-dek" data-fx="rise" style="--d:780ms">Four ways to ask a question. Which one you pick depends on what you start with: a question, a web page or a video.</p>
 
@@ -268,7 +612,7 @@
   <section class="slide slide--framework" data-label="Which one when">
     <div class="rule-band"></div>
 
-    <p class="kicker" data-fx="rise" style="--d:60ms">Part two · Which one when</p>
+    <p class="kicker" data-fx="rise" style="--d:60ms">Part three · Which one when</p>
     <h2 class="slide-title" data-split>Start from what you <em>have</em>.</h2>
     <p class="slide-subtitle" data-fx="rise" style="--d:220ms">Each one reads something different. That decides what it can answer, and what you check the answer against.</p>
 
@@ -328,7 +672,7 @@
       </div>
 
       <div class="prompt-col">
-        <p class="kicker" data-fx="rise" style="--d:80ms">Part two · 01 · AI Overviews</p>
+        <p class="kicker" data-fx="rise" style="--d:80ms">Part three · 01 · AI Overviews</p>
         <h2 class="slide-title" data-split data-split-base="160">The answer above the <em>links</em>.</h2>
         <p class="slide-subtitle" data-fx="rise" style="--d:340ms">When you search Google, an AI-written summary often appears at the top. That is an AI Overview: good for getting your bearings on a term, a date or a name. You can search with a picture too, using the camera icon in the search box.</p>
         <p class="reads" data-fx="rise" style="--d:400ms"><span class="reads-k">What it reads</span><span class="reads-v">The web, through Google’s search results. It sums up the pages it found and links to them.</span></p>
@@ -358,7 +702,7 @@
   <section class="slide slide--appendix" data-label="How reliable">
     <div class="rule-band"></div>
 
-    <p class="kicker" data-fx="rise" style="--d:60ms">Part two · How far to trust it</p>
+    <p class="kicker" data-fx="rise" style="--d:60ms">Part three · How far to trust it</p>
     <h2 class="slide-title" data-split>How reliable are AI <em>Overviews</em>?</h2>
 
     <div class="slide-body">
@@ -413,7 +757,7 @@
   <section class="slide slide--prompt-solo slide--spread" data-label="AI Mode">
     <div class="rule-band"></div>
 
-    <p class="kicker" data-fx="rise" style="--d:60ms">Part two · 02 · AI Mode</p>
+    <p class="kicker" data-fx="rise" style="--d:60ms">Part three · 02 · AI Mode</p>
     <h2 class="slide-title" data-split>Ask the whole <em>question</em>.</h2>
     <p class="slide-subtitle" data-fx="rise" style="--d:240ms">AI Mode is a separate tab on Google that answers in a conversation instead of a list of links. Find it on the results page, or go to google.com/aimode. It can read a PDF or a photo you upload, too.</p>
 
@@ -453,7 +797,7 @@
   <section class="slide slide--choice" data-label="Gemini in Chrome">
     <div class="rule-band"></div>
 
-    <p class="kicker" data-fx="rise" style="--d:60ms">Part two · 03 · Gemini in Chrome</p>
+    <p class="kicker" data-fx="rise" style="--d:60ms">Part three · 03 · Gemini in Chrome</p>
     <h2 class="slide-title" data-split>Ask the page you’re <em>on</em>.</h2>
     <p class="slide-subtitle" data-fx="rise" style="--d:260ms">Gemini in Chrome sits in your browser. It can read the page in front of you, or several open tabs at once, so you don’t have to copy anything out.</p>
 
@@ -495,7 +839,7 @@
   <section class="slide slide--ql slide--ql-reads slide--ql-video" data-label="Gemini in YouTube">
     <div class="rule-band"></div>
 
-    <p class="kicker" data-fx="rise" style="--d:60ms">Part two · 04 · Gemini in YouTube</p>
+    <p class="kicker" data-fx="rise" style="--d:60ms">Part three · 04 · Gemini in YouTube</p>
     <h2 class="slide-title" data-split>Ask a video a <em>question</em>.</h2>
     <p class="reads" data-fx="rise" style="--d:240ms"><span class="reads-k">What it reads</span><span class="reads-v">The words spoken in the video, so it can tell you what was said and when. Public videos only.</span></p>
 
@@ -549,9 +893,9 @@
        ============================================================ -->
   <section class="slide ink section-opener" data-label="Part three">
     <div class="rule-band"></div>
-    <span class="chapter-ghost" aria-hidden="true" data-fx="ghost" style="--d:150ms">03</span>
+    <span class="chapter-ghost" aria-hidden="true" data-fx="ghost" style="--d:150ms">04</span>
 
-    <div class="chapter-num" data-fx="rise" style="--d:100ms">Part three</div>
+    <div class="chapter-num" data-fx="rise" style="--d:100ms">Part four</div>
     <h1 data-split data-split-base="260" data-split-step="50">Gemini <em>Notebook.</em></h1>
     <p class="section-dek" data-fx="rise" style="--d:780ms">Answers that come only from the documents you give it, with the page for every one.</p>
 
@@ -581,6 +925,8 @@
 
 <script src="deck-stage.js"></script>
 <script src="prompt-copy.js"></script>
+<script src="predictor.js"></script>
+<script src="stream.js"></script>
 <script src="motion.js"></script>
 <script src="grid-overlay.js"></script>
 <script src="deck-video.js"></script>

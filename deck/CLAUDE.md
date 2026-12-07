@@ -8,9 +8,14 @@ Design: Guardian (the deck kit below)
 ## This deck
 
 - Running order: cover, running order, part one (the tools you can use and
-  the rules), part two (searching with AI: AI Overviews, AI Mode, Gemini in
-  Chrome, Gemini in YouTube), part three (Gemini Notebook, the longest
-  part, still to write), questions.
+  the rules), part two (where we are now: seven slides imported verbatim
+  from the AI working group deck, ../../ai-working-group on GitHub as
+  peter-guillam123/ai-working-group), part three (searching with AI: AI
+  Overviews, AI Mode, Gemini in Chrome, Gemini in YouTube), part four
+  (Gemini Notebook, the longest part, still to write), questions.
+- Imported slides keep their words. Their styles sit in styles.css in a
+  block marked "Imported from the AI working group deck", before this
+  deck's own additions so ours win where they overlap.
 - The content for part one and part two comes from the written guide in
   the folder above (`../js/site.js`, `../js/entries.js`). Keep facts
   consistent with it, especially the privacy wording: content is not used
