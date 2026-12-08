@@ -5463,3 +5463,12 @@ video.ql-img { background: var(--paper-deep); }
 .gov-list li + li { border-left: 1px solid var(--hairline); padding-left: 32px; margin-left: -16px; }
 .gov-list strong { font-size: 26px; }
 .gov-list span { font-size: 20px; }
+
+/* Beginner's guide · Governance, titles on top. Each band's name sits in
+   a thin strip across its top, in the band's colour, so the points get
+   the full width. */
+.gov { gap: 22px; }
+.gov-col { display: block; padding: 0 30px 22px 26px; }
+.gov-tag { margin: 0 0 16px; padding: 12px 0 10px; border-bottom: 1px solid var(--hairline); font-size: 17px; line-height: 1; color: var(--guardian-blue); }
+.gov-col:nth-child(2) .gov-tag { color: var(--news-red); }
+.gov-col:nth-child(3) .gov-tag { color: var(--eco-green); }
