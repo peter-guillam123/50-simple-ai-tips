@@ -5482,3 +5482,9 @@ video.ql-img { background: var(--paper-deep); }
 .gov-line { margin: 0; font-family: var(--body); font-size: 20px; line-height: 1.38; color: var(--ink-soft); }
 .gov-col { padding-bottom: 18px; }
 .gov-tag { margin-bottom: 12px; padding: 11px 0 9px; }
+/* The fourth band now matches the other three: title strip on top, its
+   line running the full width below. Spacing tightened so all four fit. */
+.gov-col--thin { display: block; padding: 0 30px 16px 26px; }
+.gov-col--thin .gov-tag { margin: 0 0 10px; padding: 11px 0 9px; border-bottom: 1px solid var(--hairline); color: var(--ink); }
+.gov { gap: 14px; }
+.slide--gov .slide-body { margin-top: -8px; }
