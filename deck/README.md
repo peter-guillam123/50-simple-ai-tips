@@ -40,7 +40,7 @@ interactive pieces come with it: `predictor.js` (the next-word slide) and
 - Hosting: GitHub Pages, behind the light password gate the vibecoding
   deck uses, or internal only.
 
-## Sources for slide 5
+## Sources
 
 Checked through search on 23 November 2026, not by reading each page in full.
 
@@ -51,6 +51,10 @@ Checked through search on 23 November 2026, not by reading each page in full.
 - Shared ChatGPT chats in Google results (July to August 2025):
   [TechCrunch](https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines),
   [Fast Company](https://www.fastcompany.com/91376687/google-indexing-chatgpt-conversations).
+- Gemini 4 Hydrogen the default in AI Mode, and for the hardest questions in
+  AI Overviews, from 12 November 2026 (Robby Stein on X, via secondary reports):
+  [DesignRush](https://news.designrush.com/seo-news-update-recap-november-core-update-ai-report-bug-hydrogen),
+  [E2M Solutions](https://www.e2msolutions.com/blog/about-core-update-gemini-hydrogen-chatgpt-business-hub/).
 - Human review and retention on consumer Gemini:
   [Gemini Apps privacy hub](https://support.google.com/gemini/answer/13594961).
 - What the Workspace agreement promises:
