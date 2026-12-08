@@ -21,10 +21,10 @@ card copies on click.
 | Cover and governance | 2 minutes | 1–2 |
 | Part one: the tools you can use | 5 minutes | 3–6 |
 | Part two: where we are now | 10 minutes | 7–13 |
-| Part three: using an LLM | 5 minutes (to settle) | 14–15, more to come |
-| Part four: searching with AI | 10 minutes | 16–22 |
-| Part five: Gemini Notebook | 20 minutes | 23, more to come |
-| Questions | 15 minutes | 24 |
+| Part three: using an LLM | 5 minutes (to settle) | 14–16, more to come |
+| Part four: searching with AI | 10 minutes | 17–23 |
+| Part five: Gemini Notebook | 20 minutes | 24, more to come |
+| Questions | 15 minutes | 25 |
 
 Part two comes from the [AI working group deck](https://peter-guillam123.github.io/ai-working-group/),
 slides 3, 5, 6, 7, 9, 10 and 8 in that order. The words are unchanged; the
@@ -66,6 +66,12 @@ starts a video from the top when its slide comes up and stops it when you
 move on. The repo is public, so recordings show public material only.
 
 ## Changelog
+
+**8 December 2026, end of the day.** "The Swiss army knife": what the
+Gemini app can do, where to find each thing in it, and a prompt to try,
+every prompt copying on click. Explaining, research, your Workspace
+files, files you upload, interactives in Canvas, and images and video,
+with the heat pump image marked as not for publication.
 
 **8 December 2026, later still.** The models slide no longer uses my
 screenshot. Like the pre-flight slide in the vibecoding taster, the Gemini

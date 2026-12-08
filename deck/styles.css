@@ -5669,3 +5669,19 @@ video.ql-img { background: var(--paper-deep); }
   76%  { transform: translate(600px, 300px); opacity: 0; }
   100% { transform: translate(600px, 300px); opacity: 0; }
 }
+
+/* Beginner's guide · The Swiss army knife. A matrix of what the Gemini app
+   can do: the job, where to find it, and a prompt that copies on click. */
+.slide--swiss .slide-subtitle { max-width: 1560px; margin-bottom: 4px; }
+.slide--swiss .slide-subtitle a { color: var(--guardian-blue); text-decoration: underline; text-underline-offset: 4px; }
+.sk-head, .sk-rows li { display: grid; grid-template-columns: 420px 360px 1fr; column-gap: 32px; }
+.sk-head { padding: 0 0 10px; border-bottom: 2px solid var(--ink); }
+.sk-head span { font-family: var(--ui); font-weight: 700; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-mute); }
+.sk-rows { list-style: none; margin: 0; padding: 0; }
+.sk-rows li { align-items: center; padding: 11px 0; border-bottom: 1px solid var(--hairline); }
+.sk-rows h3 { font-family: var(--display); font-weight: 500; font-size: 27px; line-height: 1.12; margin: 0; color: var(--ink); }
+.sk-where { margin: 0; font-family: var(--ui); font-size: 19px; line-height: 1.35; color: var(--ink-soft); }
+.sk-where b { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #ececec; color: var(--ink); font-weight: 700; }
+.sk-prompt { position: relative; margin: 0; padding: 10px 16px; background: var(--paper-bright); border: 1px solid var(--hairline); border-radius: 10px; font-family: var(--body); font-style: italic; font-size: 20px; line-height: 1.38; color: var(--ink); cursor: copy; }
+.sk-prompt:hover { border-color: var(--ink); }
+.sk-prompt:focus-visible { outline: 3px solid var(--guardian-blue); outline-offset: 3px; }
