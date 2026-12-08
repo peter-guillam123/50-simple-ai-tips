@@ -21,10 +21,10 @@ card copies on click.
 | Cover and governance | 2 minutes | 1–2 |
 | Part one: the tools you can use | 5 minutes | 3–5 |
 | Part two: where we are now | 10 minutes | 6–12 |
-| Part three: using an LLM | 5 minutes (to settle) | 13–15, more to come |
-| Part four: searching with AI | 10 minutes | 16–22 |
-| Part five: Gemini Notebook | 20 minutes | 23, more to come |
-| Questions | 15 minutes | 24 |
+| Part three: using an LLM | 5 minutes (to settle) | 13–16, more to come |
+| Part four: searching with AI | 10 minutes | 17–23 |
+| Part five: Gemini Notebook | 20 minutes | 24, more to come |
+| Questions | 15 minutes | 25 |
 
 Part two comes from the [AI working group deck](https://peter-guillam123.github.io/ai-working-group/),
 slides 3, 5, 6, 7, 9, 10 and 8 in that order. The words are unchanged; the
@@ -66,6 +66,14 @@ starts a video from the top when its slide comes up and stops it when you
 move on. The repo is public, so recordings show public material only.
 
 ## Changelog
+
+**8 December 2026, one more.** "Not sure it can help? Ask." One big chat
+box that steps through eight prompts, each a real newsroom job described
+in plain words and ending by asking whether Gemini can help or whether to
+use something else. The point is that you don't need to know what it can
+do before you try: describe the job, and it will tell you. Each prompt
+copies on click. The stepping is a small script, `deck-cycle.js`; with
+reduced motion or in print the slide shows all eight as a list.
 
 **8 December 2026, last thing.** Cut "Four more things to know". Slide 5
 now carries the point that matters, that anything you'd keep in Workspace
