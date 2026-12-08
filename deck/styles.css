@@ -5450,3 +5450,16 @@ video.ql-img { background: var(--paper-deep); }
 .gov-list { gap: 16px; }
 .gov-list strong { font-size: 27px; }
 .gov-list span { font-size: 20px; line-height: 1.38; }
+
+/* Beginner's guide · Governance, horizontal. Each frame is a full-width
+   band: its name on the left under a coloured rule, its points running
+   across in equal columns. */
+.gov { grid-template-columns: 1fr; grid-template-rows: repeat(3, auto); gap: 18px; }
+.gov-col { display: grid; grid-template-columns: 250px 1fr; column-gap: 36px; align-items: start; border-top: 1px solid var(--hairline); border-left: 6px solid var(--guardian-blue); padding: 22px 30px 24px 26px; }
+.gov-col:nth-child(2) { border-top-color: var(--hairline); border-left-color: var(--news-red); }
+.gov-col:nth-child(3) { border-top-color: var(--hairline); border-left-color: var(--eco-green); }
+.gov-tag { margin: 4px 0 0; font-size: 19px; line-height: 1.35; }
+.gov-list { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; column-gap: 32px; }
+.gov-list li + li { border-left: 1px solid var(--hairline); padding-left: 32px; margin-left: -16px; }
+.gov-list strong { font-size: 26px; }
+.gov-list span { font-size: 20px; }
