@@ -5710,3 +5710,9 @@ video.ql-img { background: var(--paper-deep); }
 .slide--ql-tall > .slide-subtitle { max-width: 1680px; font-size: 27px; line-height: 1.42; margin-bottom: 6px; }
 .slide--ql-tall .slide-body { grid-template-columns: 740px 1fr; }
 .slide--ql-tall .ql-points { gap: 22px; }
+
+/* Beginner's guide · When to use Notebook. The upload recording beside
+   three points and a one-line route in. */
+.slide--ql-nb .ql-points { gap: 20px; }
+.nb-how { margin: 4px 0 0; display: flex; align-items: baseline; gap: 14px; font-family: var(--ui); font-size: 20px; color: var(--ink-soft); }
+.nb-how a { color: var(--guardian-blue); text-decoration: underline; text-underline-offset: 3px; }

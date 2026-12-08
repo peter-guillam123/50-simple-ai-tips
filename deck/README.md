@@ -23,8 +23,8 @@ card copies on click.
 | Part two: where we are now | 10 minutes | 6–12 |
 | Part three: using an LLM | 5 minutes (to settle) | 13–16, more to come |
 | Part four: searching with AI | 10 minutes | 17–22 |
-| Part five: Gemini Notebook | 20 minutes | 23, more to come |
-| Questions | 15 minutes | 24 |
+| Part five: Gemini Notebook | 20 minutes | 23–24, more to come |
+| Questions | 15 minutes | 25 |
 
 Part two comes from the [AI working group deck](https://peter-guillam123.github.io/ai-working-group/),
 slides 3, 5, 6, 7, 9, 10 and 8 in that order. The words are unchanged; the
@@ -70,6 +70,12 @@ starts a video from the top when its slide comes up and stops it when you
 move on. The repo is public, so recordings show public material only.
 
 ## Changelog
+
+**8 December 2026, evening.** Part five starts: "When to use Gemini
+Notebook", with a recording of a notebook being made from the Premier
+League commission's decision on Manchester City, a summary appearing,
+and a question answered with citations. I cut the half-minute wait while
+the file loads, and blurred my Downloads folder in the file picker.
 
 **8 December 2026, tidying.** Cut the "start from what you have"
 overview of the four search tools. The search video slide is now "The new
