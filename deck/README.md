@@ -21,9 +21,9 @@ card copies on click.
 | Cover and governance | 2 minutes | 1–2 |
 | Part one: the tools you can use | 5 minutes | 3–6 |
 | Part two: where we are now | 10 minutes | 7–14 |
-| Part three: searching with AI | 10 minutes | 15–21 |
-| Part four: Gemini Notebook | 20 minutes | 22, more to come |
-| Questions | 15 minutes | 23 |
+| Part three: searching with AI | 10 minutes | 14–20 |
+| Part four: Gemini Notebook | 20 minutes | 21, more to come |
+| Questions | 15 minutes | 22 |
 
 Part two comes from the [AI working group deck](https://peter-guillam123.github.io/ai-working-group/),
 slides 3, 5, 6, 7, 9, 10 and 8 in that order. The words are unchanged; the
@@ -34,7 +34,6 @@ interactive pieces come with it: `predictor.js` (the next-word slide) and
 ## Still to do
 
 - Part three, Gemini Notebook.
-- A real screenshot or recording for slide 9 (an AI Overview).
 - Check on a staff account: that Gemini in Chrome is switched on for us,
   and that the Ask button shows under YouTube videos in the UK.
 - Hosting: GitHub Pages, behind the light password gate the vibecoding
@@ -66,6 +65,15 @@ starts a video from the top when its slide comes up and stops it when you
 move on. The repo is public, so recordings show public material only.
 
 ## Changelog
+
+**8 December 2026, night.** AI Overviews and AI Mode now share one slide
+and one recording: a search for an overview of the Australia Post cyber
+attack, then a follow-up question that opens AI Mode. It replaces the two
+separate slides, the AI Overviews screenshot placeholder and the annotated
+AI Mode prompt among them; the reliability slide follows it. I trimmed
+the first few seconds, which showed my search history and new-tab
+shortcuts, and cropped the empty right-hand side so the results read
+bigger.
 
 **8 December 2026, evening.** The Gemini in Chrome slide gets its own
 recording, laid out like the YouTube one: the Australian Bureau of

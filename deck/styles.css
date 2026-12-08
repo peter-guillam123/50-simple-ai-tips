@@ -5500,3 +5500,9 @@ video.ql-img { background: var(--paper-deep); }
 .hx-list li { display: grid; grid-template-columns: 230px 1fr; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--hairline); align-items: baseline; }
 .hx-list strong { font-family: var(--display); font-weight: 500; font-size: 30px; line-height: 1.1; color: var(--ink); }
 .hx-list span { font-family: var(--body); font-size: 22px; line-height: 1.4; color: var(--ink-soft); }
+
+/* Beginner's guide · A taller recording (the search one is cropped to the
+   page's content, so it is nearer square). Its column is sized to the
+   height between the reads line and the footer. */
+.slide--ql-tall .slide-body { grid-template-columns: 800px 1fr; gap: 64px; }
+.slide--ql-tall > .reads { margin-bottom: 18px; }
