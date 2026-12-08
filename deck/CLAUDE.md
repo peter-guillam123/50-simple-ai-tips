@@ -7,7 +7,8 @@ Design: Guardian (the deck kit below)
 
 ## This deck
 
-- Running order: cover, running order, part one (the tools you can use and
+- Running order: cover, governance (AI principles, editorial code, four
+  tenets, desk guidelines; summaries of Chris's text), part one (the tools you can use and
   the rules), part two (where we are now: seven slides imported verbatim
   from the AI working group deck, ../../ai-working-group on GitHub as
   peter-guillam123/ai-working-group), part three (searching with AI: AI

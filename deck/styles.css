@@ -5472,3 +5472,13 @@ video.ql-img { background: var(--paper-deep); }
 .gov-tag { margin: 0 0 16px; padding: 12px 0 10px; border-bottom: 1px solid var(--hairline); font-size: 17px; line-height: 1; color: var(--guardian-blue); }
 .gov-col:nth-child(2) .gov-tag { color: var(--news-red); }
 .gov-col:nth-child(3) .gov-tag { color: var(--eco-green); }
+
+/* Beginner's guide · Governance, a thin fourth band: title and one line
+   on a single row, in ink. */
+.gov { grid-template-rows: repeat(4, auto); gap: 16px; }
+.gov-col:nth-child(4) { border-left-color: var(--ink); }
+.gov-col--thin { display: flex; align-items: baseline; gap: 28px; padding: 14px 30px 14px 26px; }
+.gov-col--thin .gov-tag { flex: none; margin: 0; padding: 0; border: 0; color: var(--ink); }
+.gov-line { margin: 0; font-family: var(--body); font-size: 20px; line-height: 1.38; color: var(--ink-soft); }
+.gov-col { padding-bottom: 18px; }
+.gov-tag { margin-bottom: 12px; padding: 11px 0 9px; }
