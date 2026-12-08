@@ -5488,3 +5488,8 @@ video.ql-img { background: var(--paper-deep); }
 .gov-col--thin .gov-tag { margin: 0 0 10px; padding: 11px 0 9px; border-bottom: 1px solid var(--hairline); color: var(--ink); }
 .gov { gap: 14px; }
 .slide--gov .slide-body { margin-top: -8px; }
+
+/* Beginner's guide · Why not other tools. A four-sentence standfirst runs
+   the full width, a size down, so the risk list keeps its room. */
+.slide--risk .slide-title { margin-bottom: 18px; }
+.slide--risk .slide-subtitle { max-width: 1640px; font-size: 27px; line-height: 1.42; margin-bottom: 10px; }
