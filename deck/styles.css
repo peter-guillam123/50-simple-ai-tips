@@ -5430,3 +5430,23 @@ video.ql-img { background: var(--paper-deep); }
    child div of the cover, which drags the rule band into the flow.
    Pin it back to the top edge. */
 .slide.cover > div.rule-band { position: absolute; z-index: 2; }
+
+/* Beginner's guide · Governance. Three frames side by side on 4 + 4 + 4
+   columns, each under a coloured rule: the principles, the editorial
+   code, the tenets. Each item is a short heading over a line or two. */
+.gov { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--grid-gutter); align-items: stretch; }
+.gov-col { border-top: 6px solid var(--guardian-blue); background: var(--paper-deep); border-left: 1px solid var(--hairline); border-right: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); padding: 26px 28px 30px; }
+.gov-col:nth-child(2) { border-top-color: var(--news-red); }
+.gov-col:nth-child(3) { border-top-color: var(--eco-green); }
+.gov-tag { font-family: var(--ui); font-weight: 700; font-size: 18px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-mute); margin: 0 0 14px; }
+.gov-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+.gov-list li { display: flex; flex-direction: column; gap: 4px; }
+.gov-list strong { font-family: var(--display); font-weight: 500; font-size: 30px; line-height: 1.1; color: var(--ink); }
+.gov-list span { font-family: var(--body); font-size: 21px; line-height: 1.4; color: var(--ink-soft); }
+.gov-col--todo { display: flex; flex-direction: column; border-style: dashed; background: transparent; }
+.gov-todo { margin: auto; font-family: var(--mono); font-size: 20px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-mute); }
+.slide--gov .slide-title { margin-bottom: 0; }
+.gov-col { padding: 24px 26px 26px; }
+.gov-list { gap: 16px; }
+.gov-list strong { font-size: 27px; }
+.gov-list span { font-size: 20px; line-height: 1.38; }

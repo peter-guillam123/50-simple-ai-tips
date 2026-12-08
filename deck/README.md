@@ -18,7 +18,7 @@ card copies on click.
 
 | Part | Time | Slides |
 | --- | --- | --- |
-| Cover and running order | 1 minute | 1–2 |
+| Cover and governance | 2 minutes | 1–2 |
 | Part one: the tools you can use | 5 minutes | 3–6 |
 | Part two: where we are now | 10 minutes | 7–14 |
 | Part three: searching with AI | 10 minutes | 15–21 |
@@ -66,6 +66,11 @@ starts a video from the top when its slide comes up and stops it when you
 move on. The repo is public, so recordings show public material only.
 
 ## Changelog
+
+**8 December 2026.** Slide 2 is now governance instead of the running
+order: the AI principles, the editorial code and the four tenets side by
+side, each cut to three or four short points so they fit. The timings now
+live only in the table above.
 
 **7 December 2026.** A new part two, Where we are now, before searching:
 seven slides from the AI working group deck on how AI got from a chatbot
