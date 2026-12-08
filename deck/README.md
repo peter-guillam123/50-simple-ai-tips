@@ -20,7 +20,7 @@ card copies on click.
 | --- | --- | --- |
 | Cover and governance | 2 minutes | 1–2 |
 | Part one: the tools you can use | 5 minutes | 3–6 |
-| Part two: where we are now | 10 minutes | 7–14 |
+| Part two: where we are now | 10 minutes | 7–13 |
 | Part three: searching with AI | 10 minutes | 14–20 |
 | Part four: Gemini Notebook | 20 minutes | 21, more to come |
 | Questions | 15 minutes | 22 |
