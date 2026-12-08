@@ -67,6 +67,15 @@ move on. The repo is public, so recordings show public material only.
 
 ## Changelog
 
+**8 December 2026, evening.** The Gemini in Chrome slide gets its own
+recording, laid out like the YouTube one: the Australian Bureau of
+Statistics' key economic indicators page, Ask Gemini opened from the top
+of Chrome, and an explanation of seasonally adjusted data. This time I
+kept the browser bar, because the Ask Gemini button is the thing to
+show, and blurred the tab titles and bookmarks instead. The three steps
+now say "Click Ask Gemini, top right", which is what the recording
+shows; the gov.uk example went to make room.
+
 **8 December 2026, later.** The harness now comes before the loop, here
 and in the working group deck: the loop's example books a train through
 a browser, so the tools have to come first. On the harness slide, the
