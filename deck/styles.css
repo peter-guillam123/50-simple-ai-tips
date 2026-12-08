@@ -5704,3 +5704,9 @@ video.ql-img { background: var(--paper-deep); }
 .ctx-list li { display: flex; flex-direction: column; gap: 6px; border-left: 3px solid var(--hairline); padding-left: 18px; }
 .ctx-list strong { font-family: var(--display); font-weight: 500; font-size: 29px; line-height: 1.1; color: var(--ink); }
 .ctx-list span { font-family: var(--body); font-size: 20px; line-height: 1.4; color: var(--ink-soft); }
+
+/* The new Google: a standfirst in place of the reads line. */
+.slide--ql-tall > .slide-subtitle { max-width: 1560px; margin-bottom: 12px; }
+.slide--ql-tall > .slide-subtitle { max-width: 1680px; font-size: 27px; line-height: 1.42; margin-bottom: 6px; }
+.slide--ql-tall .slide-body { grid-template-columns: 740px 1fr; }
+.slide--ql-tall .ql-points { gap: 22px; }
