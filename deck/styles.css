@@ -4461,13 +4461,13 @@ body.map-open deck-stage { filter: blur(2px); }
 .layer-cols--loop { display: grid; grid-template-columns: 600px 1fr; gap: 100px; align-items: center; }
 .loop-wrap { position: relative; width: 600px; height: 600px; }
 .loop-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.loop-svg .orbit { fill: none; stroke: var(--l3); stroke-width: 3; stroke-dasharray: 10 12; opacity: 0.55; }
+.loop-svg .orbit { fill: none; stroke: var(--l4); stroke-width: 3; stroke-dasharray: 10 12; opacity: 0.55; }
 .fx-play .loop-svg .orbit { animation: orbitSpin 22s linear infinite; transform-origin: 300px 300px; }
 @keyframes orbitSpin { to { transform: rotate(360deg); } }
-.loop-svg .arrow { fill: var(--l3); }
+.loop-svg .arrow { fill: var(--l4); }
 .loop-node {
   position: absolute; width: 180px; height: 180px; border-radius: 50%;
-  background: var(--l3); color: var(--paper-bright);
+  background: var(--l4); color: var(--paper-bright);
   display: grid; place-content: center; text-align: center;
   font-family: var(--display); font-weight: 500; font-size: 44px; line-height: 1;
   box-shadow: var(--shadow-card); transform: translate(-50%, -50%);
@@ -4475,25 +4475,25 @@ body.map-open deck-stage { filter: blur(2px); }
 .loop-node small { display: block; font-family: var(--body); font-size: 19px; line-height: 1.25; opacity: 0.92; margin-top: 8px; padding: 0 18px; }
 .fx-play .loop-node[data-fx="pop"] { animation-name: fxPopC; }
 .loop-goal { position: absolute; left: 50%; top: 52%; transform: translate(-50%, -50%); width: 230px; text-align: center; font-family: var(--body); font-size: 22px; line-height: 1.35; color: var(--ink-soft); }
-.loop-goal b { display: block; font-family: var(--ui); font-size: 18px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--l3); margin-bottom: 6px; }
+.loop-goal b { display: block; font-family: var(--ui); font-size: 18px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--l4); margin-bottom: 6px; }
 .run-goal { font-family: var(--display); font-weight: 500; font-size: 36px; line-height: 1.15; margin: 0 0 20px; }
-.run-goal::before { content: '“'; color: var(--l3); }
-.run-goal::after { content: '”'; color: var(--l3); }
+.run-goal::before { content: '“'; color: var(--l4); }
+.run-goal::after { content: '”'; color: var(--l4); }
 .run { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
 .run li { display: grid; grid-template-columns: 92px 1fr; gap: 20px; align-items: baseline; font-family: var(--body); font-size: 24px; line-height: 1.34; color: var(--ink-soft); }
-.run .k { font-family: var(--ui); font-weight: 700; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--l3); text-align: right; }
+.run .k { font-family: var(--ui); font-weight: 700; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--l4); text-align: right; }
 .run li.done, .run li.done .k { color: var(--ink); font-weight: 700; }
 
 /* How long an agent can keep going: METR's measure, to scale */
-.stamina { margin-top: 34px; padding-top: 22px; border-top: 3px solid var(--l3); }
+.stamina { margin-top: 34px; padding-top: 22px; border-top: 3px solid var(--l4); }
 .stamina-rows { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 9px; }
 .stamina-rows li { display: grid; grid-template-columns: 130px 1fr 150px; gap: 18px; align-items: center; font-family: var(--ui); font-size: 19px; color: var(--ink-soft); }
 .stamina-rows .yr { font-family: var(--mono); font-size: 19px; color: var(--ink-mute); }
 .stamina-rows .track { height: 22px; position: relative; }
-.stamina-rows .fill { position: absolute; inset: 0 auto 0 0; width: var(--w); min-width: 4px; background: var(--l3); opacity: 0.45; transform-origin: left center; }
+.stamina-rows .fill { position: absolute; inset: 0 auto 0 0; width: var(--w); min-width: 4px; background: var(--l4); opacity: 0.45; transform-origin: left center; }
 .stamina-rows li:last-child .fill { opacity: 1; }
 .stamina-rows .val { font-family: var(--display); font-weight: 700; font-size: 30px; color: var(--ink); text-align: right; }
-.stamina-rows li:last-child .val { color: var(--l3); }
+.stamina-rows li:last-child .val { color: var(--l4); }
 .stamina .wg-source { font-size: 17px; }
 
 /* ---------- 09 layer 4: the harness ---------- */
@@ -4501,11 +4501,11 @@ body.map-open deck-stage { filter: blur(2px); }
 .hub { position: relative; width: 700px; height: 700px; margin-left: 40px; }
 .hub-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hub-svg line { stroke: var(--ink); stroke-width: 2; opacity: 0.22; }
-.hub-svg .rim { fill: none; stroke: var(--ink); stroke-width: 2; opacity: 0.14; }
+.hub-svg .rim { fill: none; stroke: var(--l3); stroke-width: 3; opacity: 0.5; }
 .hub-core {
   position: absolute; left: 50%; top: 50%; width: 230px; height: 230px; border-radius: 50%;
   transform: translate(-50%, -50%);
-  background: radial-gradient(circle, var(--l1) 0 34%, var(--l2) 34% 58%, var(--l3) 58% 80%, var(--l4) 80%);
+  background: radial-gradient(circle, var(--l1) 0 42%, var(--l2) 42%);
   box-shadow: var(--shadow-frame);
 }
 .hub-core span { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--ui); font-weight: 700; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--paper-bright); }
@@ -4662,9 +4662,9 @@ body.map-open deck-stage { filter: blur(2px); }
 .machines h4 { font-size: 32px; }
 .machines p { font-size: 21px; }
 .jag-close { margin-top: 26px; padding-top: 20px; font-size: 34px; }
-.slide--layer[data-layer="3"] .run { gap: 6px; }
-.slide--layer[data-layer="3"] .run-goal { font-size: 34px; margin-bottom: 16px; }
-.slide--layer[data-layer="3"] .stamina { margin-top: 24px; padding-top: 18px; }
+.slide--layer[data-layer="4"] .run { gap: 6px; }
+.slide--layer[data-layer="4"] .run-goal { font-size: 34px; margin-bottom: 16px; }
+.slide--layer[data-layer="4"] .stamina { margin-top: 24px; padding-top: 18px; }
 .machines li { padding: 12px 0; }
 .jag-close { font-size: 32px; margin-top: 22px; }
 /* Layer 1: waterfall at the top, the three stages anchored to the foot */
@@ -5493,3 +5493,10 @@ video.ql-img { background: var(--paper-deep); }
    the full width, a size down, so the risk list keeps its room. */
 .slide--risk .slide-title { margin-bottom: 18px; }
 .slide--risk .slide-subtitle { max-width: 1640px; font-size: 27px; line-height: 1.42; margin-bottom: 10px; }
+
+/* Beginner's guide · Harness examples. Three named harnesses, each with
+   one line on what it lets the model reach. */
+.hx-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.hx-list li { display: grid; grid-template-columns: 230px 1fr; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--hairline); align-items: baseline; }
+.hx-list strong { font-family: var(--display); font-weight: 500; font-size: 30px; line-height: 1.1; color: var(--ink); }
+.hx-list span { font-family: var(--body); font-size: 22px; line-height: 1.4; color: var(--ink-soft); }

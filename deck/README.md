@@ -67,6 +67,13 @@ move on. The repo is public, so recordings show public material only.
 
 ## Changelog
 
+**8 December 2026, later.** The harness now comes before the loop, here
+and in the working group deck: the loop's example books a train through
+a browser, so the tools have to come first. On the harness slide, the
+paragraph about MCP and tools that "send and spend" is gone. In its place
+are three harnesses and what each lets the model reach: Claude Code,
+Gemini in Sheets and Muse.
+
 **8 December 2026.** Slide 2 is now governance instead of the running
 order: the AI principles, the editorial code and the four tenets side by
 side, each cut to three or four short points so they fit. The timings now

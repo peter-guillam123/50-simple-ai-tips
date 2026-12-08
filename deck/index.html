@@ -285,7 +285,7 @@
 
     <div class="slide-body">
       <div data-fx="fade" style="--d:200ms">
-        <svg class="rings" viewBox="0 0 760 760" role="img" aria-label="Four concentric rings: the LLM at the centre, then reasoning, then the loop, then the harness on the outside">
+        <svg class="rings" viewBox="0 0 760 760" role="img" aria-label="Four concentric rings: the LLM at the centre, then reasoning, then the harness, then the loop on the outside">
           <defs>
             <path id="arc4" d="M 63 380 A 317 317 0 0 1 697 380"/><path id="arc3" d="M 153 380 A 227 227 0 0 1 607 380"/><path id="arc2" d="M 241 380 A 139 139 0 0 1 519 380"/>
           </defs>
@@ -294,8 +294,8 @@
           <circle class="disc d2" cx="380" cy="380" r="190" data-fx="pop" style="--d:500ms"/>
           <circle class="disc d1" cx="380" cy="380" r="105" data-fx="pop" style="--d:300ms"/>
           <g data-fx="fade" style="--d:1250ms">
-            <text class="ring-label d4-label"><textPath href="#arc4" startOffset="50%" text-anchor="middle">The harness</textPath></text>
-            <text class="ring-label"><textPath href="#arc3" startOffset="50%" text-anchor="middle">The loop</textPath></text>
+            <text class="ring-label d4-label"><textPath href="#arc4" startOffset="50%" text-anchor="middle">The loop</textPath></text>
+            <text class="ring-label"><textPath href="#arc3" startOffset="50%" text-anchor="middle">The harness</textPath></text>
             <text class="ring-label"><textPath href="#arc2" startOffset="50%" text-anchor="middle">Reasoning</textPath></text>
             <text class="core-label" x="380" y="386" text-anchor="middle">The LLM</text>
           </g>
@@ -305,8 +305,8 @@
         <ol class="layer-list">
           <li data-fx="rise" style="--d:360ms"><span class="ln">1</span><div><h3>The LLM <small>2022</small></h3><p>A large language model: it predicts the next word, having read a vast share of the internet.</p></div></li>
           <li data-fx="rise" style="--d:560ms"><span class="ln">2</span><div><h3>Reasoning <small>2024</small></h3><p>The LLM writes out a plan and its working before it answers.</p></div></li>
-          <li data-fx="rise" style="--d:760ms"><span class="ln">3</span><div><h3>The loop <small>2025</small></h3><p>Plans, acts, checks, and goes again until the job is done.</p></div></li>
-          <li data-fx="rise" style="--d:960ms"><span class="ln">4</span><div><h3>The harness <small>2025</small></h3><p>The tools and access around it: browser, files, email, apps.</p></div></li>
+          <li data-fx="rise" style="--d:760ms"><span class="ln">3</span><div><h3>The harness <small>2025</small></h3><p>The tools and access around it: browser, files, email, apps.</p></div></li>
+          <li data-fx="rise" style="--d:960ms"><span class="ln">4</span><div><h3>The loop <small>2025</small></h3><p>Plans, acts, checks, and goes again until the job is done.</p></div></li>
         </ol>
         <p class="layer-sum" data-fx="rise" style="--d:1300ms">Together, an <b>agent</b>: not a better chatbot, but something that does the work.</p>
       </div>
@@ -415,11 +415,58 @@
     </div>
   </section>
 
-  <section class="slide slide--layer" data-layer="3" data-label="Layer 3: the loop">
+  <section class="slide slide--layer" data-layer="3" data-label="Layer 3: the harness">
     <div class="rule-band"></div>
-    <div class="rings-badge" data-on="3" data-fx="fade" style="--d:200ms"><span class="badge-text">Layer 3<b>The loop</b></span><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><circle class="disc d4" cx="380" cy="380" r="370"/><circle class="disc d3" cx="380" cy="380" r="280"/><circle class="disc d2" cx="380" cy="380" r="190"/><circle class="disc d1" cx="380" cy="380" r="105"/></svg></div>
+    <div class="rings-badge" data-on="3" data-fx="fade" style="--d:200ms"><span class="badge-text">Layer 3<b>The harness</b></span><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><circle class="disc d4" cx="380" cy="380" r="370"/><circle class="disc d3" cx="380" cy="380" r="280"/><circle class="disc d2" cx="380" cy="380" r="190"/><circle class="disc d1" cx="380" cy="380" r="105"/></svg></div>
 
-    <p class="kicker" data-fx="rise" style="--d:60ms">Layer 3 · The loop</p>
+    <p class="kicker" data-fx="rise" style="--d:60ms">Layer 3 · The harness</p>
+    <h2 class="slide-title" data-split>It gets <em>tools</em>.</h2>
+
+    <div class="slide-body">
+      <div class="layer-cols layer-cols--hub">
+        <div class="hub">
+          <svg class="hub-svg" viewBox="0 0 700 700" aria-hidden="true">
+            <circle class="rim" cx="350" cy="350" r="285" data-fx="fade" style="--d:300ms"/>
+            <g data-fx="fade" style="--d:500ms">
+              <line x1="350" y1="350" x2="350" y2="65"/><line x1="350" y1="350" x2="552" y2="148"/>
+              <line x1="350" y1="350" x2="635" y2="350"/><line x1="350" y1="350" x2="552" y2="552"/>
+              <line x1="350" y1="350" x2="350" y2="635"/><line x1="350" y1="350" x2="148" y2="552"/>
+              <line x1="350" y1="350" x2="65" y2="350"/><line x1="350" y1="350" x2="148" y2="148"/>
+            </g>
+          </svg>
+          <div class="hub-core" data-fx="fade" style="--d:200ms"><span>LLM</span></div>
+          <span class="tool" style="left:350px;top:65px;--d:600ms" data-fx="pop"><i></i>Search</span>
+          <span class="tool" style="left:552px;top:148px;--d:680ms" data-fx="pop"><i></i>Browser</span>
+          <span class="tool" style="left:635px;top:350px;--d:760ms" data-fx="pop"><i></i>Your files</span>
+          <span class="tool" style="left:552px;top:552px;--d:840ms" data-fx="pop"><i></i>Code</span>
+          <span class="tool" style="left:350px;top:635px;--d:920ms" data-fx="pop"><i></i>Payments</span>
+          <span class="tool" style="left:148px;top:552px;--d:1000ms" data-fx="pop"><i></i>Email</span>
+          <span class="tool" style="left:65px;top:350px;--d:1080ms" data-fx="pop"><i></i>Calendar</span>
+          <span class="tool" style="left:148px;top:148px;--d:1160ms" data-fx="pop"><i></i>Memory</span>
+        </div>
+        <div>
+          <p class="wg-body" data-fx="rise" style="--d:300ms">The harness is everything built around the model: <strong>which tools it can use, what it can see, what it remembers, and what it must ask you first.</strong> The same model in a different harness behaves very differently.</p>
+          <p class="wg-eyebrow" data-fx="rise" style="--d:500ms;margin-top:40px">Three harnesses, three jobs</p>
+          <ul class="hx-list">
+            <li data-fx="rise" style="--d:600ms"><strong>Claude Code</strong><span>Works inside your computer’s files and command line, so it can read a whole project, write code, run it and fix what breaks.</span></li>
+            <li data-fx="rise" style="--d:720ms"><strong>Gemini in Sheets</strong><span>Sits inside your spreadsheet, so it can read the data in front of you, write formulas and fill a column for you.</span></li>
+            <li data-fx="rise" style="--d:840ms"><strong>Muse</strong><span>Meta’s personal agent reaches your email, web forms and payments, so it can book travel and shop, asking you before it pays.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-foot">
+      <span class="wm">The beginner's guide to AI in the newsroom</span>
+      <span class="num">10 / NN</span>
+    </div>
+  </section>
+
+  <section class="slide slide--layer" data-layer="4" data-label="Layer 4: the loop">
+    <div class="rule-band"></div>
+    <div class="rings-badge" data-on="4" data-fx="fade" style="--d:200ms"><span class="badge-text">Layer 4<b>The loop</b></span><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><circle class="disc d4" cx="380" cy="380" r="370"/><circle class="disc d3" cx="380" cy="380" r="280"/><circle class="disc d2" cx="380" cy="380" r="190"/><circle class="disc d1" cx="380" cy="380" r="105"/></svg></div>
+
+    <p class="kicker" data-fx="rise" style="--d:60ms">Layer 4 · The loop</p>
     <h2 class="slide-title" data-split>It keeps <em>going</em>.</h2>
 
     <div class="slide-body">
@@ -466,52 +513,6 @@
     <div class="slide-foot">
       <span class="wm">The beginner's guide to AI in the newsroom</span>
       <span class="num">09 / NN</span>
-    </div>
-  </section>
-
-  <section class="slide slide--layer" data-layer="4" data-label="Layer 4: the harness">
-    <div class="rule-band"></div>
-    <div class="rings-badge" data-on="4" data-fx="fade" style="--d:200ms"><span class="badge-text">Layer 4<b>The harness</b></span><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><circle class="disc d4" cx="380" cy="380" r="370"/><circle class="disc d3" cx="380" cy="380" r="280"/><circle class="disc d2" cx="380" cy="380" r="190"/><circle class="disc d1" cx="380" cy="380" r="105"/></svg></div>
-
-    <p class="kicker" data-fx="rise" style="--d:60ms">Layer 4 · The harness</p>
-    <h2 class="slide-title" data-split>It gets <em>tools</em>.</h2>
-
-    <div class="slide-body">
-      <div class="layer-cols layer-cols--hub">
-        <div class="hub">
-          <svg class="hub-svg" viewBox="0 0 700 700" aria-hidden="true">
-            <circle class="rim" cx="350" cy="350" r="285" data-fx="fade" style="--d:300ms"/>
-            <g data-fx="fade" style="--d:500ms">
-              <line x1="350" y1="350" x2="350" y2="65"/><line x1="350" y1="350" x2="552" y2="148"/>
-              <line x1="350" y1="350" x2="635" y2="350"/><line x1="350" y1="350" x2="552" y2="552"/>
-              <line x1="350" y1="350" x2="350" y2="635"/><line x1="350" y1="350" x2="148" y2="552"/>
-              <line x1="350" y1="350" x2="65" y2="350"/><line x1="350" y1="350" x2="148" y2="148"/>
-            </g>
-          </svg>
-          <div class="hub-core" data-fx="fade" style="--d:200ms"><span>LLM</span></div>
-          <span class="tool" style="left:350px;top:65px;--d:600ms" data-fx="pop"><i></i>Search</span>
-          <span class="tool" style="left:552px;top:148px;--d:680ms" data-fx="pop"><i></i>Browser</span>
-          <span class="tool" style="left:635px;top:350px;--d:760ms" data-fx="pop"><i></i>Your files</span>
-          <span class="tool" style="left:552px;top:552px;--d:840ms" data-fx="pop"><i></i>Code</span>
-          <span class="tool risky" style="left:350px;top:635px;--d:920ms" data-fx="pop"><i></i>Payments</span>
-          <span class="tool risky" style="left:148px;top:552px;--d:1000ms" data-fx="pop"><i></i>Email</span>
-          <span class="tool" style="left:65px;top:350px;--d:1080ms" data-fx="pop"><i></i>Calendar</span>
-          <span class="tool" style="left:148px;top:148px;--d:1160ms" data-fx="pop"><i></i>Memory</span>
-        </div>
-        <div>
-          <p class="wg-body" data-fx="rise" style="--d:300ms">The harness is everything built around the model: <strong>which tools it can use, what it can see, what it remembers, and what it must ask you first.</strong> The same model in a different harness behaves very differently.</p>
-          <p class="wg-body" data-fx="rise" style="--d:440ms;margin-top:22px">Most now plug into apps through a shared standard, MCP, so any tool can connect to any model. The red ones are those that let it send and spend.</p>
-          <p class="wg-eyebrow" data-fx="rise" style="--d:600ms;margin-top:40px">Harnesses you'll hear about</p>
-          <ul class="harness-names" data-fx="rise" style="--d:700ms">
-            <li>Claude Code</li><li>Claude Cowork</li><li>Claude in Chrome</li><li>OpenAI Codex</li><li>ChatGPT Work</li><li>Gemini Spark</li><li>Perplexity Comet</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="slide-foot">
-      <span class="wm">The beginner's guide to AI in the newsroom</span>
-      <span class="num">10 / NN</span>
     </div>
   </section>
 
