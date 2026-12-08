@@ -23,8 +23,8 @@ card copies on click.
 | Part two: where we are now | 10 minutes | 6–12 |
 | Part three: using an LLM | 5 minutes (to settle) | 13–16, more to come |
 | Part four: searching with AI | 10 minutes | 17–22 |
-| Part five: Gemini Notebook | 20 minutes | 23–24, more to come |
-| Questions | 15 minutes | 25 |
+| Part five: Gemini Notebook | 20 minutes | 23–25, more to come |
+| Questions | 15 minutes | 26 |
 
 Part two comes from the [AI working group deck](https://peter-guillam123.github.io/ai-working-group/),
 slides 3, 5, 6, 7, 9, 10 and 8 in that order. The words are unchanged; the
@@ -70,6 +70,11 @@ starts a video from the top when its slide comes up and stops it when you
 move on. The repo is public, so recordings show public material only.
 
 ## Changelog
+
+**8 December 2026, late evening.** "Five ways to use it": finding every
+mention of something across a pile of documents, finding telling
+examples, comparing documents, sharing a notebook with a team, and
+preparing for an interview. Each has a prompt that copies on click.
 
 **8 December 2026, evening.** Part five starts: "When to use Gemini
 Notebook", with a recording of a notebook being made from the Premier

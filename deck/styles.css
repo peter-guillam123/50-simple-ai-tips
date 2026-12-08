@@ -5716,3 +5716,22 @@ video.ql-img { background: var(--paper-deep); }
 .slide--ql-nb .ql-points { gap: 20px; }
 .nb-how { margin: 4px 0 0; display: flex; align-items: baseline; gap: 14px; font-family: var(--ui); font-size: 20px; color: var(--ink-soft); }
 .nb-how a { color: var(--guardian-blue); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Beginner's guide · Five ways to use Notebook. Numbered rows: what to
+   use it for, a line on why, and a prompt that copies on click. Own
+   class names, because the imported working group styles redefine .way. */
+.nbu-head, .nbu-row { display: grid; grid-template-columns: 72px 640px 1fr; column-gap: 36px; }
+.nbu-head { padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.nbu-head span { font-family: var(--ui); font-weight: 700; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-mute); }
+.nbu-list { list-style: none; margin: 0; padding: 0; }
+.nbu-row { align-items: center; padding: 14px 0; border-bottom: 1px solid var(--hairline); }
+.nbu-num { font-family: var(--display); font-weight: 700; font-size: 44px; line-height: 1; color: var(--guardian-blue); }
+.nbu-row:nth-child(2) .nbu-num { color: var(--news-red); }
+.nbu-row:nth-child(3) .nbu-num { color: var(--eco-green); }
+.nbu-row:nth-child(4) .nbu-num { color: var(--ink); }
+.nbu-row:nth-child(5) .nbu-num { color: var(--guardian-blue); }
+.nbu-main h3 { font-family: var(--display); font-weight: 500; font-size: 28px; line-height: 1.12; margin: 0 0 4px; color: var(--ink); }
+.nbu-main p { margin: 0; font-family: var(--body); font-size: 19px; line-height: 1.38; color: var(--ink-soft); }
+.nbu-ask { position: relative; margin: 0; padding: 10px 16px; background: var(--paper-bright); border: 1px solid var(--hairline); border-radius: 10px; font-family: var(--body); font-style: italic; font-size: 20px; line-height: 1.38; color: var(--ink); cursor: copy; }
+.nbu-ask:hover { border-color: var(--ink); }
+.nbu-ask:focus-visible { outline: 3px solid var(--guardian-blue); outline-offset: 3px; }
