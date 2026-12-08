@@ -21,9 +21,10 @@ card copies on click.
 | Cover and governance | 2 minutes | 1–2 |
 | Part one: the tools you can use | 5 minutes | 3–6 |
 | Part two: where we are now | 10 minutes | 7–13 |
-| Part three: searching with AI | 10 minutes | 14–20 |
-| Part four: Gemini Notebook | 20 minutes | 21, more to come |
-| Questions | 15 minutes | 22 |
+| Part three: using an LLM | 5 minutes (to settle) | 14–15, more to come |
+| Part four: searching with AI | 10 minutes | 16–22 |
+| Part five: Gemini Notebook | 20 minutes | 23, more to come |
+| Questions | 15 minutes | 24 |
 
 Part two comes from the [AI working group deck](https://peter-guillam123.github.io/ai-working-group/),
 slides 3, 5, 6, 7, 9, 10 and 8 in that order. The words are unchanged; the
@@ -65,6 +66,13 @@ starts a video from the top when its slide comes up and stops it when you
 move on. The repo is public, so recordings show public material only.
 
 ## Changelog
+
+**8 December 2026, late.** A new part three, Using an LLM, before
+searching: the Gemini app, starting with models and thinking. The slide
+uses my screenshot of the model menu, says what Google says each option is
+for, and recommends leaving it on Auto, which picks the model and the
+thinking level for each question. Searching is now part four and Notebook
+part five.
 
 **8 December 2026, night.** AI Overviews and AI Mode now share one slide
 and one recording: a search for an overview of the Australia Post cyber

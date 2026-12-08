@@ -5506,3 +5506,23 @@ video.ql-img { background: var(--paper-deep); }
    height between the reads line and the footer. */
 .slide--ql-tall .slide-body { grid-template-columns: 800px 1fr; gap: 64px; }
 .slide--ql-tall > .reads { margin-bottom: 18px; }
+
+/* Beginner's guide · Models and thinking. The app's own menu on the left
+   with the thinking levels under it; what each model is for on the right,
+   Auto marked as the advice. */
+.slide--models .slide-subtitle { max-width: 1500px; margin-bottom: 8px; }
+.models { display: grid; grid-template-columns: 820px 1fr; gap: 64px; align-items: start; }
+.models-frame { box-shadow: var(--shadow-frame); border-radius: 14px; overflow: hidden; background: #e8f0fb; }
+.models-frame img { display: block; width: 100%; height: auto; }
+.models-think { margin: 24px 0 0; font-family: var(--body); font-size: 21px; line-height: 1.45; color: var(--ink-soft); }
+.models-think b { color: var(--ink); }
+.models-k { display: block; font-family: var(--ui); font-weight: 700; font-size: 17px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 6px; }
+.models-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.models-list li { display: flex; flex-direction: column; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--hairline); }
+.models-list strong { font-family: var(--display); font-weight: 500; font-size: 32px; line-height: 1.1; color: var(--ink); }
+.models-list strong small { font-family: var(--mono); font-size: 17px; letter-spacing: 0.06em; color: var(--ink-mute); margin-left: 10px; }
+.models-list span { font-family: var(--body); font-size: 21px; line-height: 1.4; color: var(--ink-soft); }
+.models-list li.is-pick { border-left: 6px solid var(--eco-green); padding-left: 20px; background: var(--paper-deep); }
+.models-tag { font-style: normal; font-family: var(--ui); font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--paper-bright); background: var(--eco-green); padding: 4px 10px 5px; margin-left: 12px; vertical-align: middle; }
+.models-list li.models-tip { border-bottom: 0; padding-top: 18px; font-family: var(--body); font-style: italic; font-size: 21px; line-height: 1.4; color: var(--ink); }
+.models { grid-template-columns: 760px 1fr; }

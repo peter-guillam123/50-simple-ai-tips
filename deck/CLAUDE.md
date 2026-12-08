@@ -11,9 +11,11 @@ Design: Guardian (the deck kit below)
   tenets, desk guidelines; summaries of Chris's text), part one (the tools you can use and
   the rules), part two (where we are now: seven slides imported verbatim
   from the AI working group deck, ../../ai-working-group on GitHub as
-  peter-guillam123/ai-working-group), part three (searching with AI: AI
-  Overviews, AI Mode, Gemini in Chrome, Gemini in YouTube), part four
-  (Gemini Notebook, the longest part, still to write), questions.
+  peter-guillam123/ai-working-group), part three (using an LLM: the
+  Gemini app, starting with models and thinking; advice is leave it on
+  Auto), part four (searching with AI: AI Overviews and AI Mode, Gemini in
+  Chrome, Gemini in YouTube), part five (Gemini Notebook, the longest
+  part, still to write), questions.
 - Imported slides keep their words. Their styles sit in styles.css in a
   block marked "Imported from the AI working group deck", before this
   deck's own additions so ours win where they overlap.
