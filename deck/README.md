@@ -67,6 +67,13 @@ move on. The repo is public, so recordings show public material only.
 
 ## Changelog
 
+**8 December 2026, later still.** The models slide no longer uses my
+screenshot. Like the pre-flight slide in the vibecoding taster, the Gemini
+menu is drawn in code: a pointer opens the model menu, looks at the
+thinking levels and picks Auto, and the button ends up reading Auto. It's
+sharper on a projector, has none of Google's promotional pictures, and
+can be changed when Google renames things again.
+
 **8 December 2026, late.** A new part three, Using an LLM, before
 searching: the Gemini app, starting with models and thinking. The slide
 uses my screenshot of the model menu, says what Google says each option is

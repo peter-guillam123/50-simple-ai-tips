@@ -622,17 +622,41 @@
 
     <div class="slide-body">
       <div class="models">
-        <div class="models-left">
-          <div class="models-frame" data-fx="photo" style="--d:300ms"><img src="images/gemini-models.png" alt="The Gemini app’s model menu: Auto, Everyday help (4 Hydrogen), Deeper analysis (4 Neon), Code and complex work (4 Carbon), and a Thinking level menu with Low, Medium and High."></div>
-          <p class="models-think" data-fx="rise" style="--d:700ms"><span class="models-k">Thinking level</span><b>Low</b> gives fast, short answers to simple questions. <b>Medium</b> balances speed and depth. <b>High</b> works carefully through complex, multi-step questions, and takes longer.</p>
-        </div>
         <ol class="models-list">
-          <li class="is-pick" data-fx="rise" style="--d:420ms"><strong>Auto <em class="models-tag">Our advice</em></strong><span>Adapts to your needs. Gemini picks the model, and how hard to think, for each question.</span></li>
-          <li data-fx="rise" style="--d:520ms"><strong>Everyday help <small>Hydrogen</small></strong><span>Fast. Quick questions, summaries, rewording.</span></li>
-          <li data-fx="rise" style="--d:620ms"><strong>Deeper analysis <small>Neon</small></strong><span>Reasons more deeply. Long documents, comparisons, research.</span></li>
-          <li data-fx="rise" style="--d:720ms"><strong>Code &amp; complex work <small>Carbon</small></strong><span>The heaviest. Long, multi-step jobs, and slower for it.</span></li>
-          <li class="models-tip" data-fx="rise" style="--d:880ms">Answer feels thin? Switch to Deeper analysis, or a higher thinking level, and ask again.</li>
+          <li class="is-pick" data-fx="rise" style="--d:320ms"><strong>Auto <em class="models-tag">Our advice</em></strong><span>Adapts to your needs. Gemini picks the model, and how hard to think, for each question.</span></li>
+          <li data-fx="rise" style="--d:420ms"><strong>Everyday help <small>Hydrogen</small></strong><span>Fast. Quick questions, summaries, rewording.</span></li>
+          <li data-fx="rise" style="--d:520ms"><strong>Deeper analysis <small>Neon</small></strong><span>Reasons more deeply. Long documents, comparisons, research.</span></li>
+          <li data-fx="rise" style="--d:620ms"><strong>Code &amp; complex work <small>Carbon</small></strong><span>The heaviest. Long, multi-step jobs, and slower for it.</span></li>
+          <li class="models-tip" data-fx="rise" style="--d:780ms">Answer feels thin? Switch to Deeper analysis, or a higher thinking level, and ask again.</li>
         </ol>
+
+        <div class="models-right">
+          <div class="gm" aria-hidden="true" data-fx="fade" style="--d:560ms">
+            <div class="gm-bar">
+              <span class="gm-btn"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></span>
+              <span class="gm-ph">Ask Gemini</span>
+              <span class="gm-pill"><span class="gm-pill-txt"><span class="gm-p-neon">Neon</span><span class="gm-p-auto">Auto</span></span><svg class="gm-chev" viewBox="0 0 24 24" width="22" height="22"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </div>
+
+            <div class="gm-menu">
+              <span class="gm-opt gm-o-auto"><i class="gm-chk gm-chk-auto"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span><b>Auto</b><small>Adapts to your needs</small></span></span>
+              <span class="gm-opt"><i></i><span><b>Everyday help</b><small>4 Hydrogen</small></span></span>
+              <span class="gm-opt"><i class="gm-chk gm-chk-neon"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span><b>Deeper analysis</b><small>4 Neon</small></span></span>
+              <span class="gm-opt"><i></i><span><b>Code &amp; complex work</b><small>4 Carbon</small></span></span>
+              <span class="gm-rule"></span>
+              <span class="gm-opt gm-o-think"><i></i><span><b>Thinking level</b></span><em>›</em></span>
+            </div>
+
+            <div class="gm-sub">
+              <span class="gm-opt"><i class="gm-chk"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span><b>Low</b><small>Fast and efficient</small></span></span>
+              <span class="gm-opt"><i></i><span><b>Medium</b><small>Balanced depth</small></span></span>
+              <span class="gm-opt"><i></i><span><b>High</b><small>Extra thorough</small></span></span>
+            </div>
+
+            <svg class="gm-cursor" viewBox="0 0 24 24" width="38" height="38"><path d="M3 2l7 19 2.6-7.4L20 11z" fill="#121212" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="models-think" data-fx="rise" style="--d:860ms"><span class="models-k">Thinking level</span><b>Low</b> gives fast, short answers to simple questions. <b>Medium</b> balances speed and depth. <b>High</b> works carefully through complex, multi-step questions, and takes longer.</p>
+        </div>
       </div>
     </div>
 

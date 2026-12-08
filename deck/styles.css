@@ -5526,3 +5526,146 @@ video.ql-img { background: var(--paper-deep); }
 .models-tag { font-style: normal; font-family: var(--ui); font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--paper-bright); background: var(--eco-green); padding: 4px 10px 5px; margin-left: 12px; vertical-align: middle; }
 .models-list li.models-tip { border-bottom: 0; padding-top: 18px; font-family: var(--body); font-style: italic; font-size: 21px; line-height: 1.4; color: var(--ink); }
 .models { grid-template-columns: 760px 1fr; }
+
+/* Beginner's guide · Models and thinking, drawn. The Gemini model menu
+   in code, after the vibecoding taster's pre-flight slide: the pointer
+   opens the menu, looks at the thinking levels, and picks Auto. Fourteen
+   seconds a loop, active slide only. At rest (reduced motion, print)
+   both menus sit open with Auto and Low ticked. */
+.slide--models .models { grid-template-columns: 5fr 7fr; gap: 56px; align-items: start; }
+.slide--models .models-think { margin-top: 18px; }
+.gm {
+  position: relative; height: 500px; border-radius: 28px; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 55% 70%, #cfe2fa 0%, rgba(207,226,250,0) 65%),
+    linear-gradient(180deg, #eef4fc 0%, #e3edf9 100%);
+  border: 1px solid var(--hairline); box-shadow: var(--shadow-card);
+  font-family: var(--ui); color: #1f1f1f;
+}
+.gm-bar {
+  position: absolute; left: 32px; right: 32px; top: 32px; height: 84px;
+  border-radius: 42px; background: #fff; box-shadow: 0 4px 18px rgba(30,60,120,0.10);
+  display: flex; align-items: center; padding: 0 18px 0 16px;
+}
+.gm-btn { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; color: #444746; }
+.gm-ph { margin-left: 18px; font-size: 27px; color: #5f6368; }
+.gm-pill { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px 11px 22px; border-radius: 999px; background: #ececec; font-size: 24px; }
+.gm-pill-txt { display: inline-grid; }
+.gm-pill-txt > span { grid-area: 1 / 1; }
+.gm-p-neon { opacity: 0; }
+.gm-chev { transform: rotate(180deg); }
+.gm-menu, .gm-sub {
+  position: absolute; background: #fff; border-radius: 22px;
+  box-shadow: 0 10px 34px rgba(30,60,120,0.16); padding: 8px;
+  display: flex; flex-direction: column;
+}
+.gm-menu { left: 300px; top: 128px; width: 340px; }
+.gm-sub { left: 630px; top: 254px; width: 250px; }
+.gm-opt {
+  display: grid; grid-template-columns: 26px 1fr auto; align-items: center; column-gap: 10px;
+  min-height: 60px; padding: 0 12px; border-radius: 14px;
+}
+.gm-opt b { display: block; font-size: 21px; font-weight: 400; line-height: 1.2; color: #1f1f1f; }
+.gm-opt small { display: block; font-size: 17px; line-height: 1.2; color: #80868b; }
+.gm-opt em { font-style: normal; font-size: 24px; color: #5f6368; }
+.gm-o-think { background: #ececec; }
+.gm-chk { display: grid; place-items: center; color: #1f1f1f; font-style: normal; }
+.gm-chk-neon { opacity: 0; }
+.gm-rule { height: 1px; background: #e0e0e0; margin: 4px 10px; }
+.gm-cursor {
+  position: absolute; left: 0; top: 0; opacity: 0;
+  transform: translate(470px, 172px); transform-origin: 3px 2px;
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,0.25));
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-deck-active] .gm-cursor    { animation: gmCursor 14s ease-in-out infinite both; }
+  [data-deck-active] .gm-menu      { animation: gmMenu 14s ease infinite both; }
+  [data-deck-active] .gm-sub       { animation: gmSub 14s ease infinite both; }
+  [data-deck-active] .gm-chev      { animation: gmChev 14s ease infinite both; }
+  [data-deck-active] .gm-chk-neon  { animation: gmNeon 14s ease infinite both; }
+  [data-deck-active] .gm-chk-auto  { animation: gmAuto 14s ease infinite both; }
+  [data-deck-active] .gm-p-neon    { animation: gmNeon 14s ease infinite both; }
+  [data-deck-active] .gm-p-auto    { animation: gmAuto 14s ease infinite both; }
+  [data-deck-active] .gm-o-auto    { animation: gmAutoHi 14s ease infinite both; }
+  [data-deck-active] .gm-o-think   { animation: gmThinkHi 14s ease infinite both; }
+}
+@keyframes gmCursor {
+  0%   { transform: translate(560px, 470px); opacity: 0; }
+  3%   { transform: translate(560px, 470px); opacity: 1; }
+  10%  { transform: translate(745px, 76px); }
+  11%  { transform: translate(745px, 76px) scale(0.8); }
+  12%  { transform: translate(745px, 76px) scale(1); }
+  20%  { transform: translate(470px, 232px); }
+  28%  { transform: translate(470px, 430px); }
+  36%  { transform: translate(745px, 300px); }
+  44%  { transform: translate(745px, 424px); }
+  52%  { transform: translate(470px, 430px); }
+  62%  { transform: translate(470px, 168px); }
+  63%  { transform: translate(470px, 168px) scale(0.8); }
+  64.5% { transform: translate(470px, 168px) scale(1); opacity: 1; }
+  76%  { transform: translate(560px, 300px); opacity: 0; }
+  100% { transform: translate(560px, 300px); opacity: 0; }
+}
+@keyframes gmMenu {
+  0%, 11.5%  { opacity: 0; transform: translateY(-8px); }
+  13.5%, 68% { opacity: 1; transform: translateY(0); }
+  71%, 100%  { opacity: 0; transform: translateY(-4px); }
+}
+@keyframes gmSub {
+  0%, 28.5%  { opacity: 0; transform: translateX(-8px); }
+  30.5%, 50% { opacity: 1; transform: translateX(0); }
+  52%, 100%  { opacity: 0; transform: translateX(0); }
+}
+@keyframes gmChev {
+  0%, 11%    { transform: rotate(0deg); }
+  13%, 68%   { transform: rotate(180deg); }
+  71%, 100%  { transform: rotate(0deg); }
+}
+@keyframes gmNeon {
+  0%, 63.5%  { opacity: 1; }
+  64.5%, 97% { opacity: 0; }
+  99%, 100%  { opacity: 1; }
+}
+@keyframes gmAuto {
+  0%, 63.5%  { opacity: 0; }
+  64.5%, 97% { opacity: 1; }
+  99%, 100%  { opacity: 0; }
+}
+@keyframes gmAutoHi {
+  0%, 61%    { background: transparent; }
+  62%, 66%   { background: #e8eefa; }
+  68%, 100%  { background: transparent; }
+}
+@keyframes gmThinkHi {
+  0%, 26%    { background: transparent; }
+  28%, 51%   { background: #ececec; }
+  53%, 100%  { background: transparent; }
+}
+@media print { .gm * { animation: none !important; } .gm { box-shadow: none !important; } }
+
+/* Fit: the drawing is wider than first planned (7 of 12 columns, about
+   946px), so the pointer path is set for that width, and everything sits
+   a little higher so the thinking line clears the footer. */
+.gm { height: 462px; }
+.gm-bar { top: 24px; }
+.gm-menu { top: 116px; }
+.gm-sub { top: 242px; }
+.slide--models .models-think { margin-top: 12px; }
+.slide--models .slide-subtitle { margin-bottom: 0; }
+@keyframes gmCursor {
+  0%   { transform: translate(600px, 440px); opacity: 0; }
+  3%   { transform: translate(600px, 440px); opacity: 1; }
+  10%  { transform: translate(830px, 64px); }
+  11%  { transform: translate(830px, 64px) scale(0.8); }
+  12%  { transform: translate(830px, 64px) scale(1); }
+  20%  { transform: translate(470px, 214px); }
+  28%  { transform: translate(470px, 404px); }
+  36%  { transform: translate(755px, 340px); }
+  44%  { transform: translate(755px, 400px); }
+  52%  { transform: translate(470px, 404px); }
+  62%  { transform: translate(470px, 152px); }
+  63%  { transform: translate(470px, 152px) scale(0.8); }
+  64.5% { transform: translate(470px, 152px) scale(1); opacity: 1; }
+  76%  { transform: translate(600px, 300px); opacity: 0; }
+  100% { transform: translate(600px, 300px); opacity: 0; }
+}
