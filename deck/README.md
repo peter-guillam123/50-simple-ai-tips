@@ -55,6 +55,10 @@ Checked through search on 23 November 2026, not by reading each page in full.
   AI Overviews, from 12 November 2026 (Robby Stein on X, via secondary reports):
   [DesignRush](https://news.designrush.com/seo-news-update-recap-november-core-update-ai-report-bug-hydrogen),
   [E2M Solutions](https://www.e2msolutions.com/blog/about-core-update-gemini-hydrogen-chatgpt-business-hub/).
+- Gemini Notebook's phone app records up to an hour of audio as a source
+  (announced 15 September 2026, rolled out by late October):
+  [9to5Google](https://9to5google.com/2026/10/27/gemini-notebook-recorder/),
+  [Digital Trends](https://www.digitaltrends.com/computing/gemini-notebook-live-audio-recording-mobile/).
 - Human review and retention on consumer Gemini:
   [Gemini Apps privacy hub](https://support.google.com/gemini/answer/13594961).
 - What the Workspace agreement promises:
