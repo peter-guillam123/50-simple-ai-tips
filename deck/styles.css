@@ -5686,30 +5686,21 @@ video.ql-img { background: var(--paper-deep); }
 .sk-prompt:hover { border-color: var(--ink); }
 .sk-prompt:focus-visible { outline: 3px solid var(--guardian-blue); outline-offset: 3px; }
 
-/* Beginner's guide · Ask if it can help. One large chat box that shows a
-   prompt at a time, each copyable; deck-cycle.js steps through them.
-   Without the script, with reduced motion, or in print, every prompt
-   shows as a quiet two-column list instead. */
+/* Beginner's guide · Ask if it can help. The deck's typed-prompt card,
+   looping through prompts (deck-cycle.js), above a row on giving it
+   context. */
 .slide--askit .slide-subtitle { max-width: 1500px; }
-.askit { display: flex; flex-direction: column; align-items: center; gap: 30px; }
-.askit-card { width: 1380px; background: #fff; border-radius: 36px; box-shadow: 0 18px 60px rgba(30,60,120,0.14), 0 2px 6px rgba(30,60,120,0.06); padding: 30px 48px 40px; }
-.askit-head { display: flex; align-items: center; gap: 12px; font-family: var(--ui); font-size: 22px; color: #5f6368; padding-bottom: 18px; border-bottom: 1px solid #ececec; }
-.askit-spark { color: var(--guardian-blue); display: grid; place-items: center; }
-.askit-count { margin-left: auto; font-family: var(--mono); font-size: 18px; letter-spacing: 0.08em; color: #9aa0a6; }
-.askit-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 40px; padding-top: 20px; }
-.askit-list li { position: relative; font-family: var(--body); font-size: 20px; line-height: 1.4; color: var(--ink); cursor: copy; padding: 8px 12px; border-radius: 12px; }
-.askit-list li:hover { background: #f3f6fb; }
-.askit-list li:focus-visible { outline: 3px solid var(--guardian-blue); outline-offset: 2px; }
-/* Cycling: the items stack in one cell, one on show. */
-.askit-list.is-cycling { display: grid; grid-template-columns: 1fr; min-height: 250px; align-items: center; padding-top: 28px; }
-.askit-list.is-cycling li { grid-area: 1 / 1; font-size: 44px; line-height: 1.3; padding: 0; opacity: 0; transform: translateY(14px); transition: opacity 600ms ease, transform 600ms ease; pointer-events: none; }
-.askit-list.is-cycling li.is-on { opacity: 1; transform: none; pointer-events: auto; }
-.askit-list.is-cycling li:hover { background: transparent; }
-.askit-pattern { margin: 0; font-family: var(--body); font-size: 26px; line-height: 1.4; color: var(--ink-soft); text-align: center; }
-.askit-pattern b { color: var(--ink); font-weight: 700; }
-.askit-k { display: inline-block; font-family: var(--ui); font-weight: 700; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--news-red); margin-right: 14px; vertical-align: 3px; }
-@media print { .askit-count { display: none; } }
-.askit { gap: 22px; }
-.askit-card { padding: 24px 44px 28px; }
-.askit-list { gap: 4px 36px; padding-top: 14px; }
-.askit-list li { font-size: 18px; line-height: 1.38; padding: 6px 10px; }
+.askit { display: flex; flex-direction: column; gap: 34px; }
+.askit-box { position: relative; max-width: none; cursor: copy; }
+.askit-box:focus-visible { outline: 3px solid var(--guardian-blue); outline-offset: 4px; }
+.askit-box .prompt-body { padding: 26px 40px 30px; min-height: 196px; }
+.askit-box .prompt-text { font-size: 40px; line-height: 1.32; margin: 0; }
+.askit-count { margin-left: auto; margin-right: 18px; font-family: var(--mono); font-size: 17px; letter-spacing: 0.08em; color: var(--ink-mute); }
+.askit-box .prompt-head { display: flex; align-items: center; }
+.ctx { border-top: 2px solid var(--ink); padding-top: 18px; }
+.ctx-lead { margin: 0 0 14px; font-family: var(--body); font-size: 26px; color: var(--ink-soft); }
+.ctx-lead b { color: var(--news-red); font-weight: 700; }
+.ctx-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--grid-gutter); }
+.ctx-list li { display: flex; flex-direction: column; gap: 6px; border-left: 3px solid var(--hairline); padding-left: 18px; }
+.ctx-list strong { font-family: var(--display); font-weight: 500; font-size: 29px; line-height: 1.1; color: var(--ink); }
+.ctx-list span { font-family: var(--body); font-size: 20px; line-height: 1.4; color: var(--ink-soft); }

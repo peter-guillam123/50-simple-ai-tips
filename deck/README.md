@@ -67,13 +67,19 @@ move on. The repo is public, so recordings show public material only.
 
 ## Changelog
 
+**8 December 2026, and again.** The "ask if it can help" slide, take two.
+It was a good idea and an ugly slide. Now the prompts type themselves into
+the same prompt card the rest of the deck uses, one after another, each
+pausing long enough to read. The "pattern" line went, because the prompts
+make the point. In its place, a row on giving it context: who you are,
+what it's for, what you have, what you want back.
+
 **8 December 2026, one more.** "Not sure it can help? Ask." One big chat
 box that steps through eight prompts, each a real newsroom job described
 in plain words and ending by asking whether Gemini can help or whether to
 use something else. The point is that you don't need to know what it can
 do before you try: describe the job, and it will tell you. Each prompt
-copies on click. The stepping is a small script, `deck-cycle.js`; with
-reduced motion or in print the slide shows all eight as a list.
+copies on click. The typing is a small script, `deck-cycle.js`.
 
 **8 December 2026, last thing.** Cut "Four more things to know". Slide 5
 now carries the point that matters, that anything you'd keep in Workspace
