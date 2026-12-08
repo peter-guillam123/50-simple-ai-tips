@@ -14,8 +14,8 @@ Design: Guardian (the deck kit below)
   peter-guillam123/ai-working-group), part three (using an LLM: the
   Gemini app, starting with models and thinking; advice is leave it on
   Auto), part four (searching with AI: AI Overviews and AI Mode, Gemini in
-  Chrome, Gemini in YouTube), part five (Gemini Notebook, the longest
-  part, still to write), questions.
+  Chrome, Gemini in YouTube), part five (working with data and documents:
+  Gemini Notebook, then Gemini in Sheets; the longest part), questions.
 - Imported slides keep their words. Their styles sit in styles.css in a
   block marked "Imported from the AI working group deck", before this
   deck's own additions so ours win where they overlap.

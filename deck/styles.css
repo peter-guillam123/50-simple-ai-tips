@@ -5735,3 +5735,11 @@ video.ql-img { background: var(--paper-deep); }
 .nbu-ask { position: relative; margin: 0; padding: 10px 16px; background: var(--paper-bright); border: 1px solid var(--hairline); border-radius: 10px; font-family: var(--body); font-style: italic; font-size: 20px; line-height: 1.38; color: var(--ink); cursor: copy; }
 .nbu-ask:hover { border-color: var(--ink); }
 .nbu-ask:focus-visible { outline: 3px solid var(--guardian-blue); outline-offset: 3px; }
+
+/* Gemini in Sheets: full-width standfirst, a size down, so the video and
+   the three points clear the footer. */
+.slide--ql-sheets > .slide-subtitle { max-width: 1680px; font-size: 27px; line-height: 1.42; margin-bottom: 6px; }
+.slide--ql-sheets .slide-body { grid-template-columns: 900px 1fr; gap: 56px; }
+.slide--ql-sheets .ql-points { gap: 18px; }
+.slide--ql-sheets .ql-point h3 { font-size: 32px; }
+.slide--ql-sheets .ql-point p { font-size: 21px; }

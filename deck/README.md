@@ -23,8 +23,8 @@ card copies on click.
 | Part two: where we are now | 10 minutes | 6–12 |
 | Part three: using an LLM | 5 minutes (to settle) | 13–16, more to come |
 | Part four: searching with AI | 10 minutes | 17–22 |
-| Part five: Gemini Notebook | 20 minutes | 23–25, more to come |
-| Questions | 15 minutes | 26 |
+| Part five: working with data and documents | 20 minutes | 23–26, more to come |
+| Questions | 15 minutes | 27 |
 
 Part two comes from the [AI working group deck](https://peter-guillam123.github.io/ai-working-group/),
 slides 3, 5, 6, 7, 9, 10 and 8 in that order. The words are unchanged; the
@@ -59,6 +59,10 @@ Checked through search on 23 November 2026, not by reading each page in full.
   (announced 15 September 2026, rolled out by late October):
   [9to5Google](https://9to5google.com/2026/10/27/gemini-notebook-recorder/),
   [Digital Trends](https://www.digitaltrends.com/computing/gemini-notebook-live-audio-recording-mobile/).
+- Gemini in Sheets: Google's claim of state-of-the-art results on
+  SpreadsheetBench (70.48%), March 2026:
+  [Google](https://blog.google/products-and-platforms/products/workspace/gemini-google-sheets-state-of-the-art/).
+  Independent tests are mixed; no source found for a specially trained model.
 - Human review and retention on consumer Gemini:
   [Gemini Apps privacy hub](https://support.google.com/gemini/answer/13594961).
 - What the Workspace agreement promises:
@@ -74,6 +78,12 @@ starts a video from the top when its slide comes up and stops it when you
 move on. The repo is public, so recordings show public material only.
 
 ## Changelog
+
+**8 December 2026, night.** Part five is now "Working with data and
+documents", not just Notebook. A new slide, "For numbers, use Sheets",
+with a recording of Gemini in Sheets adding a plain-English summary
+column to the MPs' register of interests. The sheet's classification
+label is blurred.
 
 **8 December 2026, late evening.** "Five ways to use it": finding every
 mention of something across a pile of documents, finding telling
